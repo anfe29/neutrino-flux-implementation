@@ -1,0 +1,60 @@
+hadron-production database toy-NA61-441e739c2416: 98 NA61 bins -> 98 eigenvectors + 8 uncovered parameters = 106 shared nu ids
+LBNF-like: 303310 exit hadrons x 4 copies, 45 grid nodes, 1680 kernel rows x 7 positions (29s)
+NuMI-like: 222163 exit hadrons x 4 copies, 27 grid nodes (7s)
+  [LBNF-like] responses done; bootstrap (200) ...
+  [LBNF-like] interpolation hold-outs (8 per run) ...
+  [NuMI-like] responses done; bootstrap (200) ...
+  [NuMI-like] interpolation hold-outs (8 per run) ...
+releases written and re-read; joint vector 960 bins (38s)
+analysis bins: 508 (LBNF 293: 220, LBNF 280: 218, NuMI: 70)
+
+Uncertainty at the on-axis peak, by source (fraction of flux)
+  LBNF 293  E=3.05 GeV: nu 0.1241  theta 0.0016  stat 0.0119  interp 0.0000  total 0.1247  theta mean shift +0.00057
+  LBNF 280  E=3.05 GeV: nu 0.1151  theta 0.0081  stat 0.0125  interp 0.0000  total 0.1160  theta mean shift -0.00039
+  NuMI      E=4.15 GeV: nu 0.1261  theta 0.0058  stat 0.0190  interp 0.0000  total 0.1276  theta mean shift -0.00089
+
+V1 hadron production: J J^T vs 400 event-by-event throws, the SAME throw applied to both facilities
+  separability at nominal: |model - event-by-event| / flux median 0.0014, 95% 0.0072
+  nu block: sd(model)/sd(brute force) median 0.985 [5-95%: 0.931, 1.025]  (sampling precision ~0.035)
+    within run             mean |rho| 0.684   rms(rho_model - rho_bf) 0.036   (sampling noise ~0.028)
+    LBNF 293 x LBNF 280    mean |rho| 0.679   rms(rho_model - rho_bf) 0.036   (sampling noise ~0.029)
+    LBNF x NuMI            mean |rho| 0.719   rms(rho_model - rho_bf) 0.040   (sampling noise ~0.026)
+
+V2 beam configuration: quadratic moments vs re-tracking at 150 configurations drawn from the priors
+  (224s)
+  (a) closed-form moments vs 20000 theta samples through the same response: sd ratio median 1.0097 [0.8722, 1.2121], max |d rho| 0.317, mean shift within 1.38 standard errors (median)
+      effect on the total uncertainty: at most 0.78% of it in any bin
+  (b) model vs re-tracked brute force, energy bins merged by 4:
+  mean shift 1/2 tr(H S): rms pull vs brute-force mean 2.49 (would be 3.26 if the shift were ignored)
+  theta block: sd(model)/sd(brute force) median 1.076 [5-95%: 0.814, 1.313]  (sampling precision ~0.058)
+    within run             mean |rho| 0.598   rms(rho_model - rho_bf) 0.145   (sampling noise ~0.053)
+    LBNF 293 x LBNF 280    mean |rho| 0.536   rms(rho_model - rho_bf) 0.121   (sampling noise ~0.056)
+    LBNF x NuMI            mean |rho| 0.000   rms(rho_model - rho_bf) 0.057   (sampling noise ~0.082)
+  theta block, gradient only (no Hessian): sd(model)/sd(brute force) median 1.064 [5-95%: 0.772, 1.294]  (sampling precision ~0.058)
+    within run             mean |rho| 0.615   rms(rho_model - rho_bf) 0.153   (sampling noise ~0.051)
+    LBNF 293 x LBNF 280    mean |rho| 0.550   rms(rho_model - rho_bf) 0.130   (sampling noise ~0.055)
+    LBNF x NuMI            mean |rho| 0.000   rms(rho_model - rho_bf) 0.057   (sampling noise ~0.082)
+  theta block, fine bins (model + bin-migration noise): sd(model)/sd(brute force) median 1.168 [5-95%: 0.949, 1.783]  (sampling precision ~0.058)
+    within run             mean |rho| 0.415   rms(rho_model - rho_bf) 0.235   (sampling noise ~0.065)
+    LBNF 293 x LBNF 280    mean |rho| 0.378   rms(rho_model - rho_bf) 0.200   (sampling noise ~0.067)
+    LBNF x NuMI            mean |rho| 0.000   rms(rho_model - rho_bf) 0.070   (sampling noise ~0.082)
+
+V3 joint coverage: 150 brute-force samples with theta AND nu varied together (merged bins)
+  joint (nu + theta): sd(model)/sd(brute force) median 1.136 [5-95%: 0.994, 1.170]  (sampling precision ~0.058)
+    within run             mean |rho| 0.647   rms(rho_model - rho_bf) 0.093   (sampling noise ~0.049)
+    LBNF 293 x LBNF 280    mean |rho| 0.646   rms(rho_model - rho_bf) 0.094   (sampling noise ~0.049)
+    LBNF x NuMI            mean |rho| 0.689   rms(rho_model - rho_bf) 0.077   (sampling noise ~0.045)
+  top 6 eigenmodes (99.5% of variance): mean chi2/K = 0.90 (expect 1), fraction above the 95% quantile = 0.020 (expect 0.05)
+  whitened variance of the 5 leading modes: 0.75, 0.91, 1.12, 0.95, 0.76 (expect 1 +- 0.12)
+
+V4 MC statistics: bootstrap vs an independent target-stage sample (LBNF-like runs)
+  rms of (independent - nominal)/(sqrt2 sigma): bootstrap 0.93, per-bin sum(w^2) 1.24  (expect 1)
+  bootstrap sigma / sum(w^2) sigma median 1.31: decay copies of one hadron are not independent
+  statistical correlation between the 293 kA and 280 kA on-axis peaks: 0.78 (same hadrons); between facilities: 0 (independent samples)
+
+V5 at an off-node configuration (I = 0.99, horn-1 x = +1.5 mm, target z = +15 mm), LBNF 293 kA
+  27 nodes, 13 with negative coefficients
+  propagated J(theta) J(theta)^T: sd/sd_bf median 0.982 [0.907, 1.101], rms d(rho) 0.042
+  interpolated sum c_i C_i:       sd/sd_bf median 0.982 [0.902, 1.102], rms d(rho) 0.042; min eigenvalue / max = -1.37e-04 (72 negative)
+
+figures written to results/joint/

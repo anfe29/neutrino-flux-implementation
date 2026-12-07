@@ -1,0 +1,134 @@
+== build ==
+field: 2520 production + 42 absorption parameters; hyperparameters fitted (14s)
+model samples: LBNF 227560 exit hadrons, NuMI 148800, atmospheric 1642853 records (63s)
+nature samples built (69s)
+analysis bins: LBNF ND 212, LBNF FD 32, NuMI ND 68, ATM 102  (70s)
+  nature / base model - 1, LBNF ND : median +0.078, range [-0.219, +0.357]
+  nature / base model - 1, LBNF FD : median +0.071, range [-0.057, +0.207]
+  nature / base model - 1, NuMI ND : median +0.045, range [-0.152, +0.338]
+  nature / base model - 1, ATM     : median +0.037, range [-0.065, +0.130]
+
+== S1 prior: hyperparameters from thin-target data, transfer to held-out energies and nuclei ==
+  sigma   = 0.168  (x/ 2.73)
+  l_x     = 0.474  (x/ 1.73)
+  l_pT    = 1.020  (x/ 1.63)
+  l_lnE   = 5.176  (x/ 2.59)
+  l_lnA   = 3.000  (x/ 87.87)
+  rho_ch  = 0.910  (x/ 1.48)
+  nugget  = 0.007  (x/ 5.59)
+  HARP-like p+N2 12 GeV          fit   truth vs posterior: chi2   3.8 / 24 modes, rms residual 0.012, posterior sd 0.030
+  NA61-like p+C 31 GeV (pi)      fit   truth vs posterior: chi2   6.6 / 32 modes, rms residual 0.011, posterior sd 0.021
+  NA61-like p+C 31 GeV (K)       fit   truth vs posterior: chi2   9.1 / 26 modes, rms residual 0.047, posterior sd 0.028
+  NA61-like p+C 120 GeV (pi)     fit   truth vs posterior: chi2  11.2 / 33 modes, rms residual 0.011, posterior sd 0.021
+  NA61-like p+C 120 GeV (K)      fit   truth vs posterior: chi2   9.7 / 28 modes, rms residual 0.029, posterior sd 0.028
+  NA49-like p+C 158 GeV (pi)     fit   truth vs posterior: chi2  13.9 / 32 modes, rms residual 0.014, posterior sd 0.022
+  NA61-like pi+C 60 GeV          fit   truth vs posterior: chi2   6.4 / 28 modes, rms residual 0.017, posterior sd 0.032
+  held-out p+air 20 GeV (pi)     HELD  truth vs posterior: chi2   5.3 / 31 modes, rms residual 0.008, posterior sd 0.026
+  held-out p+air 300 GeV (pi)    HELD  truth vs posterior: chi2  14.3 / 30 modes, rms residual 0.026, posterior sd 0.032
+
+== S2 linearity: exact re-weighting vs footprint, field draws at k sigma ==
+  LBNF ND  (prior sd median 0.223): nonlinearity / prior sigma at 1, 2, 3 sigma = 0.265, 0.543, 1.250   (relative to the linear shift: 0.183, 0.333, 0.406)
+  LBNF FD  (prior sd median 0.230): nonlinearity / prior sigma at 1, 2, 3 sigma = 0.176, 0.304, 1.493   (relative to the linear shift: 0.137, 0.218, 0.409)
+  NuMI ND  (prior sd median 0.212): nonlinearity / prior sigma at 1, 2, 3 sigma = 0.124, 0.671, 1.256   (relative to the linear shift: 0.139, 0.253, 0.475)
+  ATM      (prior sd median 0.151): nonlinearity / prior sigma at 1, 2, 3 sigma = 0.084, 0.490, 0.888   (relative to the linear shift: 0.107, 0.239, 0.374)
+  local parameters at k sigma (exact response vs gradient, relative to the gradient's shift):
+    LBNF ND  t0: 0.030, 0.061, 0.091; t1: 0.108, 0.217, 0.325; t2: 0.030, 0.061, 0.091
+    LBNF FD  t0: 0.031, 0.062, 0.093; t1: 0.552, 1.103, 1.655; t2: 0.039, 0.077, 0.116
+    NuMI ND  t0: 0.035, 0.069, 0.104; t1: 0.417, 0.834, 1.250; t2: 0.036, 0.072, 0.107
+    ATM      t0: 0.052, 0.107, 0.166; t1: 0.047, 0.097, 0.151
+
+== S3 prior footprint overlap: correlations induced by the shared field alone ==
+  LBNF ND on-axis 1-5    sd 0.216 | +1.00 +1.00 +1.00 +1.00 +0.88 +0.87
+  LBNF ND 20 m 0.4-1.5   sd 0.239 | +1.00 +1.00 +1.00 +0.99 +0.87 +0.87
+  LBNF FD 1-5            sd 0.217 | +1.00 +1.00 +1.00 +1.00 +0.88 +0.87
+  NuMI ND on-axis 2-6    sd 0.215 | +1.00 +0.99 +1.00 +1.00 +0.88 +0.88
+  ATM nu_mu vert 0.5-5   sd 0.150 | +0.88 +0.87 +0.88 +0.88 +1.00 +1.00
+  ATM nu_e vert 0.5-5    sd 0.152 | +0.87 +0.87 +0.87 +0.88 +1.00 +1.00
+  with l_lnA = 0.3: corr(LBNF FD, ATM nu_mu) = +0.72, corr(NuMI, ATM nu_mu) = +0.72
+  with l_lnA = 0.1 (C and air nearly independent): corr(LBNF FD, ATM nu_mu) = +0.15, corr(NuMI, ATM nu_mu) = +0.15
+
+== S4a closure: pseudo-data from the model itself at a random field point and beam/primary offsets ==
+  [1e+04 linear] it  1  FD bins: chi2 1.1/6 | FD 1-5 GeV: pull +0.16 | FD/ND 1-5 GeV: pull -0.32 | ATM nu_mu vert: pull -0.28 | ATM nu_mu/nu_e vert: pull +0.57
+  [1e+04 exact ] it  3  FD bins: chi2 1.0/12 | FD 1-5 GeV: pull +0.30 | FD/ND 1-5 GeV: pull -0.03 | ATM nu_mu vert: pull -0.24 | ATM nu_mu/nu_e vert: pull +0.59
+  [1e+08 linear] it  1  FD bins: chi2 0.8/4 | FD 1-5 GeV: pull +0.02 | FD/ND 1-5 GeV: pull -2.53 | ATM nu_mu vert: pull -0.12 | ATM nu_mu/nu_e vert: pull +0.19
+  [1e+08 exact ] it  3  FD bins: chi2 0.3/13 | FD 1-5 GeV: pull +0.10 | FD/ND 1-5 GeV: pull -0.01 | ATM nu_mu vert: pull -0.12 | ATM nu_mu/nu_e vert: pull +0.36
+
+== S4 exposure scan (Asimov): bias as pull, precision as relative sd ==
+  [beam     1e+04 linear] it  1 ( 2.5s)  FD 1-5: pull +0.05 sd 0.0127 | FD/ND: pull -1.78 sd 0.0007 | FD bins chi2  88.3/6 | ATM mu: pull -0.25 sd 0.119 | ATM mu/e: pull +0.07 sd 0.0077 | data chi2/bin LBNF ND 0.04, NuMI ND 0.17
+  [beam     1e+04 exact ] it  3 ( 4.5s)  FD 1-5: pull +0.14 sd 0.0152 | FD/ND: pull -0.68 sd 0.0023 | FD bins chi2  15.4/23 | ATM mu: pull -0.23 sd 0.120 | ATM mu/e: pull +0.05 sd 0.0128 | data chi2/bin LBNF ND 0.03, NuMI ND 0.11
+  [beam     1e+04 robust] it  1 ( 4.1s)  FD 1-5: pull +0.12 sd 0.0176 | FD/ND: pull -0.18 sd 0.0088 | FD bins chi2  15.3/23 | ATM mu: pull -0.23 sd 0.120 | ATM mu/e: pull +0.04 sd 0.0150 | data chi2/bin LBNF ND 0.03, NuMI ND 0.11
+  [beam     1e+05 linear] it  1 ( 2.6s)  FD 1-5: pull -0.15 sd 0.0109 | FD/ND: pull -2.19 sd 0.0004 | FD bins chi2  84.6/6 | ATM mu: pull -0.28 sd 0.119 | ATM mu/e: pull +0.11 sd 0.0077 | data chi2/bin LBNF ND 0.35, NuMI ND 1.50
+  [beam     1e+05 exact ] it  3 ( 4.5s)  FD 1-5: pull +0.01 sd 0.0138 | FD/ND: pull -0.60 sd 0.0022 | FD bins chi2  15.4/23 | ATM mu: pull -0.25 sd 0.120 | ATM mu/e: pull +0.06 sd 0.0128 | data chi2/bin LBNF ND 0.19, NuMI ND 0.35
+  [beam     1e+05 robust] it  2 ( 4.4s)  FD 1-5: pull -0.01 sd 0.0164 | FD/ND: pull -0.15 sd 0.0088 | FD bins chi2  15.3/23 | ATM mu: pull -0.25 sd 0.120 | ATM mu/e: pull +0.05 sd 0.0150 | data chi2/bin LBNF ND 0.19, NuMI ND 0.35
+  [beam     1e+06 linear] it  1 ( 2.4s)  FD 1-5: pull -0.63 sd 0.0103 | FD/ND: pull -2.84 sd 0.0002 | FD bins chi2 538.4/6 | ATM mu: pull -0.39 sd 0.119 | ATM mu/e: pull +0.16 sd 0.0077 | data chi2/bin LBNF ND 2.74, NuMI ND 9.28
+  [beam     1e+06 exact ] it  3 ( 4.4s)  FD 1-5: pull -0.21 sd 0.0133 | FD/ND: pull -0.57 sd 0.0022 | FD bins chi2  15.5/23 | ATM mu: pull -0.27 sd 0.120 | ATM mu/e: pull +0.07 sd 0.0128 | data chi2/bin LBNF ND 0.50, NuMI ND 0.62
+  [beam     1e+06 robust] it  2 ( 4.9s)  FD 1-5: pull -0.17 sd 0.0160 | FD/ND: pull -0.15 sd 0.0088 | FD bins chi2  15.4/23 | ATM mu: pull -0.27 sd 0.120 | ATM mu/e: pull +0.06 sd 0.0150 | data chi2/bin LBNF ND 0.49, NuMI ND 0.61
+  [beam     1e+07 linear] it  1 ( 2.9s)  FD 1-5: pull -0.62 sd 0.0101 | FD/ND: pull -6.25 sd 0.0002 | FD bins chi2 931.8/5 | ATM mu: pull -0.41 sd 0.118 | ATM mu/e: pull -0.07 sd 0.0077 | data chi2/bin LBNF ND 13.66, NuMI ND 37.81
+  [beam     1e+07 exact ] it  4 ( 5.7s)  FD 1-5: pull -0.36 sd 0.0131 | FD/ND: pull -0.56 sd 0.0022 | FD bins chi2  15.8/23 | ATM mu: pull -0.28 sd 0.119 | ATM mu/e: pull +0.08 sd 0.0128 | data chi2/bin LBNF ND 0.75, NuMI ND 0.73
+  [beam     1e+07 robust] it  2 ( 5.0s)  FD 1-5: pull -0.26 sd 0.0158 | FD/ND: pull -0.15 sd 0.0088 | FD bins chi2  15.5/23 | ATM mu: pull -0.28 sd 0.120 | ATM mu/e: pull +0.06 sd 0.0150 | data chi2/bin LBNF ND 0.74, NuMI ND 0.71
+  [beam     1e+08 linear] it  1 ( 2.8s)  FD 1-5: pull +0.55 sd 0.0100 | FD/ND: pull -11.47 sd 0.0001 | FD bins chi2 310.7/4 | ATM mu: pull -0.23 sd 0.118 | ATM mu/e: pull -0.20 sd 0.0077 | data chi2/bin LBNF ND 40.14, NuMI ND 102.77
+  [beam     1e+08 exact ] it  4 ( 5.2s)  FD 1-5: pull -0.42 sd 0.0131 | FD/ND: pull -0.56 sd 0.0022 | FD bins chi2  15.9/23 | ATM mu: pull -0.29 sd 0.119 | ATM mu/e: pull +0.07 sd 0.0128 | data chi2/bin LBNF ND 0.88, NuMI ND 0.75
+  [beam     1e+08 robust] it  2 ( 4.4s)  FD 1-5: pull -0.28 sd 0.0158 | FD/ND: pull -0.16 sd 0.0088 | FD bins chi2  15.6/23 | ATM mu: pull -0.28 sd 0.120 | ATM mu/e: pull +0.06 sd 0.0150 | data chi2/bin LBNF ND 0.86, NuMI ND 0.73
+  [beam+atm 1e+04 linear] it  1 ( 3.1s)  FD 1-5: pull +0.05 sd 0.0127 | FD/ND: pull -1.79 sd 0.0007 | FD bins chi2  88.4/6 | ATM mu: pull -0.33 sd 0.022 | ATM mu/e: pull -0.01 sd 0.0067 | data chi2/bin LBNF ND 0.04, NuMI ND 0.17, ATM 0.08
+  [beam+atm 1e+04 exact ] it  3 ( 7.0s)  FD 1-5: pull +0.14 sd 0.0152 | FD/ND: pull -0.68 sd 0.0023 | FD bins chi2  15.4/23 | ATM mu: pull -0.29 sd 0.024 | ATM mu/e: pull +0.01 sd 0.0122 | data chi2/bin LBNF ND 0.03, NuMI ND 0.11, ATM 0.07
+  [beam+atm 1e+04 robust] it  1 ( 5.1s)  FD 1-5: pull +0.12 sd 0.0176 | FD/ND: pull -0.18 sd 0.0088 | FD bins chi2  15.3/23 | ATM mu: pull -0.28 sd 0.026 | ATM mu/e: pull +0.01 sd 0.0145 | data chi2/bin LBNF ND 0.03, NuMI ND 0.11, ATM 0.07
+  [beam+atm 1e+05 linear] it  1 ( 3.1s)  FD 1-5: pull -0.19 sd 0.0109 | FD/ND: pull -2.26 sd 0.0004 | FD bins chi2  87.6/6 | ATM mu: pull -0.35 sd 0.019 | ATM mu/e: pull -0.12 sd 0.0049 | data chi2/bin LBNF ND 0.35, NuMI ND 1.50, ATM 0.79
+  [beam+atm 1e+05 exact ] it  3 ( 8.5s)  FD 1-5: pull -0.01 sd 0.0137 | FD/ND: pull -0.61 sd 0.0022 | FD bins chi2  15.4/23 | ATM mu: pull -0.30 sd 0.022 | ATM mu/e: pull +0.10 sd 0.0117 | data chi2/bin LBNF ND 0.19, NuMI ND 0.35, ATM 0.41
+  [beam+atm 1e+05 robust] it  2 ( 7.7s)  FD 1-5: pull -0.03 sd 0.0164 | FD/ND: pull -0.16 sd 0.0088 | FD bins chi2  15.3/23 | ATM mu: pull -0.31 sd 0.024 | ATM mu/e: pull +0.07 sd 0.0141 | data chi2/bin LBNF ND 0.19, NuMI ND 0.35, ATM 0.40
+  [beam+atm 1e+06 linear] it  1 ( 3.7s)  FD 1-5: pull -1.02 sd 0.0103 | FD/ND: pull -3.09 sd 0.0002 | FD bins chi2 558.2/6 | ATM mu: pull -0.42 sd 0.019 | ATM mu/e: pull +0.18 sd 0.0026 | data chi2/bin LBNF ND 2.76, NuMI ND 9.29, ATM 6.16
+  [beam+atm 1e+06 exact ] it  3 ( 8.5s)  FD 1-5: pull -0.25 sd 0.0133 | FD/ND: pull -0.58 sd 0.0022 | FD bins chi2  15.6/23 | ATM mu: pull -0.32 sd 0.022 | ATM mu/e: pull +0.20 sd 0.0114 | data chi2/bin LBNF ND 0.50, NuMI ND 0.62, ATM 0.77
+  [beam+atm 1e+06 robust] it  2 ( 7.6s)  FD 1-5: pull -0.20 sd 0.0159 | FD/ND: pull -0.15 sd 0.0088 | FD bins chi2  15.4/23 | ATM mu: pull -0.33 sd 0.024 | ATM mu/e: pull +0.12 sd 0.0140 | data chi2/bin LBNF ND 0.49, NuMI ND 0.61, ATM 0.74
+  [beam+atm 1e+07 linear] it  1 ( 3.0s)  FD 1-5: pull -1.85 sd 0.0100 | FD/ND: pull -6.47 sd 0.0002 | FD bins chi2 947.4/5 | ATM mu: pull -0.53 sd 0.019 | ATM mu/e: pull +1.27 sd 0.0015 | data chi2/bin LBNF ND 13.74, NuMI ND 37.82, ATM 22.77
+  [beam+atm 1e+07 exact ] it  4 ( 7.6s)  FD 1-5: pull -0.41 sd 0.0131 | FD/ND: pull -0.58 sd 0.0022 | FD bins chi2  15.8/23 | ATM mu: pull -0.32 sd 0.022 | ATM mu/e: pull +0.21 sd 0.0113 | data chi2/bin LBNF ND 0.75, NuMI ND 0.73, ATM 0.85
+  [beam+atm 1e+07 robust] it  2 ( 5.9s)  FD 1-5: pull -0.29 sd 0.0158 | FD/ND: pull -0.15 sd 0.0088 | FD bins chi2  15.5/23 | ATM mu: pull -0.33 sd 0.024 | ATM mu/e: pull +0.12 sd 0.0139 | data chi2/bin LBNF ND 0.74, NuMI ND 0.71, ATM 0.81
+  [beam+atm 1e+08 linear] it  1 ( 2.9s)  FD 1-5: pull -1.47 sd 0.0099 | FD/ND: pull -11.92 sd 0.0001 | FD bins chi2 309.2/4 | ATM mu: pull -0.61 sd 0.019 | ATM mu/e: pull +0.10 sd 0.0012 | data chi2/bin LBNF ND 40.57, NuMI ND 103.31, ATM 35.33
+  [beam+atm 1e+08 exact ] it  4 ( 7.7s)  FD 1-5: pull -0.48 sd 0.0130 | FD/ND: pull -0.57 sd 0.0022 | FD bins chi2  16.0/23 | ATM mu: pull -0.32 sd 0.022 | ATM mu/e: pull +0.20 sd 0.0113 | data chi2/bin LBNF ND 0.88, NuMI ND 0.75, ATM 0.86
+  [beam+atm 1e+08 robust] it  2 ( 6.0s)  FD 1-5: pull -0.32 sd 0.0157 | FD/ND: pull -0.16 sd 0.0088 | FD bins chi2  15.6/23 | ATM mu: pull -0.33 sd 0.024 | ATM mu/e: pull +0.11 sd 0.0139 | data chi2/bin LBNF ND 0.86, NuMI ND 0.73, ATM 0.82
+
+== S5 coverage: pseudo-experiments (scenario 'beam') ==
+  [1e+05 linear] 25 PE (61s): FD 1-5 GeV: mean -0.22 rms 1.26 in 1 sd 0.44 | FD/ND 1-5 GeV: mean -2.32 rms 2.58 in 1 sd 0.04 | ATM nu_mu vert: mean -0.31 rms 0.36 in 1 sd 1.00 | FD bins chi2/K 15.50
+  [1e+05 robust] 25 PE (138s): FD 1-5 GeV: mean -0.07 rms 0.91 in 1 sd 0.64 | FD/ND 1-5 GeV: mean -0.16 rms 0.17 in 1 sd 1.00 | ATM nu_mu vert: mean -0.28 rms 0.33 in 1 sd 1.00 | FD bins chi2/K 0.72
+  [1e+08 linear] 25 PE (63s): FD 1-5 GeV: mean +0.48 rms 1.30 in 1 sd 0.52 | FD/ND 1-5 GeV: mean -11.47 rms 11.55 in 1 sd 0.00 | ATM nu_mu vert: mean -0.27 rms 0.31 in 1 sd 1.00 | FD bins chi2/K 76.70
+  [1e+08 robust] 25 PE (117s): FD 1-5 GeV: mean -0.31 rms 0.90 in 1 sd 0.72 | FD/ND 1-5 GeV: mean -0.16 rms 0.17 in 1 sd 1.00 | ATM nu_mu vert: mean -0.31 rms 0.35 in 1 sd 1.00 | FD bins chi2/K 0.72
+
+== S5b independent 'nature' samples: is the residual bias a fixed MC fluctuation? (highest exposure, Asimov) ==
+  nature sample 0 [beam    ] FD 1-5 pull -0.28 | FD/ND pull -0.16 | ATM mu pull -0.28 | ATM mu/e pull +0.06 | FD bins chi2/K 0.68
+  nature sample 0 [beam+atm] FD 1-5 pull -0.32 | FD/ND pull -0.16 | ATM mu pull -0.33 | ATM mu/e pull +0.11 | FD bins chi2/K 0.68
+  nature sample 1 [beam    ] FD 1-5 pull -0.09 | FD/ND pull -0.11 | ATM mu pull -0.23 | ATM mu/e pull +0.61 | FD bins chi2/K 0.89
+  nature sample 1 [beam+atm] FD 1-5 pull -0.12 | FD/ND pull -0.11 | ATM mu pull -0.27 | ATM mu/e pull +0.69 | FD bins chi2/K 0.89
+  nature sample 2 [beam    ] FD 1-5 pull -0.14 | FD/ND pull -0.25 | ATM mu pull -0.21 | ATM mu/e pull -0.24 | FD bins chi2/K 0.75
+  nature sample 2 [beam+atm] FD 1-5 pull -0.18 | FD/ND pull -0.25 | ATM mu pull -0.35 | ATM mu/e pull -0.19 | FD bins chi2/K 0.75
+  nature sample 3 [beam    ] FD 1-5 pull -0.04 | FD/ND pull -0.01 | ATM mu pull -0.35 | ATM mu/e pull -0.05 | FD bins chi2/K 0.51
+  nature sample 3 [beam+atm] FD 1-5 pull -0.09 | FD/ND pull -0.01 | ATM mu pull -0.70 | ATM mu/e pull -0.21 | FD bins chi2/K 0.51
+  nature sample 4 [beam    ] FD 1-5 pull -0.43 | FD/ND pull -0.29 | ATM mu pull -0.36 | ATM mu/e pull -0.06 | FD bins chi2/K 0.68
+  nature sample 4 [beam+atm] FD 1-5 pull -0.46 | FD/ND pull -0.29 | ATM mu pull -0.67 | ATM mu/e pull +0.01 | FD bins chi2/K 0.69
+  [beam    ] FD 1-5 GeV     : mean pull over nature samples -0.20, rms 0.24
+  [beam    ] FD/ND 1-5 GeV  : mean pull over nature samples -0.16, rms 0.19
+  [beam    ] ATM nu_mu vert : mean pull over nature samples -0.29, rms 0.29
+  [beam+atm] FD 1-5 GeV     : mean pull over nature samples -0.23, rms 0.27
+  [beam+atm] FD/ND 1-5 GeV  : mean pull over nature samples -0.17, rms 0.19
+  [beam+atm] ATM nu_mu vert : mean pull over nature samples -0.46, rms 0.50
+
+== S6 tension: NuMI-like flux distorted around 2.5 GeV (a 'focusing' effect no shared parameter describes) ==
+  no injection: NuMI leave-one-out predictive chi2/K 0.64 (16 modes)
+  [+5%, 1e+07, exact ] data chi2/bin NuMI 0.82, LBNF ND 0.75 | leave-one-out chi2/K: LBNF ND 0.97, NuMI ND 0.86 | FD 1-5 pull -0.05, FD/ND pull -0.54
+  [+5%, 1e+07, robust] data chi2/bin NuMI 0.77, LBNF ND 0.74 | leave-one-out chi2/K: LBNF ND 0.92, NuMI ND 0.84 | FD 1-5 pull +0.02, FD/ND pull -0.15
+  [+10%, 1e+07, exact ] data chi2/bin NuMI 1.07, LBNF ND 0.75 | leave-one-out chi2/K: LBNF ND 0.98, NuMI ND 1.19 | FD 1-5 pull +0.27, FD/ND pull -0.51
+  [+10%, 1e+07, robust] data chi2/bin NuMI 0.93, LBNF ND 0.74 | leave-one-out chi2/K: LBNF ND 0.93, NuMI ND 1.16 | FD 1-5 pull +0.29, FD/ND pull -0.14
+
+== S7 sensitivity at the highest exposure, robust treatment ==
+  [beam    ] fitted hyperparameters                     FD 1-5: pull -0.28 sd 0.0158 | FD/ND: pull -0.16 sd 0.0088 | ATM mu: pull -0.28 sd 0.120
+  [beam    ] l_lnA = 0.3 (C-air correlation 0.82)       FD 1-5: pull -0.29 sd 0.0158 | FD/ND: pull -0.15 sd 0.0088 | ATM mu: pull -0.18 sd 0.124
+  [beam    ] l_lnE halved                               FD 1-5: pull -0.17 sd 0.0159 | FD/ND: pull -0.15 sd 0.0088 | ATM mu: pull -0.20 sd 0.123
+  [beam    ] discrepancy 0.5%                           FD 1-5: pull -0.37 sd 0.0138 | FD/ND: pull -0.27 sd 0.0048 | ATM mu: pull -0.28 sd 0.119
+  [beam    ] discrepancy 2%                             FD 1-5: pull -0.18 sd 0.0219 | FD/ND: pull -0.09 sd 0.0172 | ATM mu: pull -0.27 sd 0.121
+  [beam    ] l_lnA = 0.1 (C and air nearly independent) FD 1-5: pull -0.29 sd 0.0158 | FD/ND: pull -0.15 sd 0.0088 | ATM mu: pull -0.14 sd 0.126
+  [beam+atm] fitted hyperparameters                     FD 1-5: pull -0.31 sd 0.0157 | FD/ND: pull -0.16 sd 0.0088 | ATM mu: pull -0.33 sd 0.024
+  [beam+atm] l_lnA = 0.3 (C-air correlation 0.82)       FD 1-5: pull -0.32 sd 0.0157 | FD/ND: pull -0.16 sd 0.0088 | ATM mu: pull -0.31 sd 0.024
+  [beam+atm] l_lnE halved                               FD 1-5: pull -0.21 sd 0.0159 | FD/ND: pull -0.15 sd 0.0088 | ATM mu: pull -0.34 sd 0.024
+  [beam+atm] discrepancy 0.5%                           FD 1-5: pull -0.41 sd 0.0138 | FD/ND: pull -0.27 sd 0.0048 | ATM mu: pull -0.34 sd 0.022
+  [beam+atm] discrepancy 2%                             FD 1-5: pull -0.19 sd 0.0218 | FD/ND: pull -0.09 sd 0.0172 | ATM mu: pull -0.29 sd 0.028
+  [beam+atm] l_lnA = 0.1 (C and air nearly independent) FD 1-5: pull -0.30 sd 0.0158 | FD/ND: pull -0.15 sd 0.0088 | ATM mu: pull -0.33 sd 0.024
+figure written: results/global/exposure_scan.png
+
+total time 849s

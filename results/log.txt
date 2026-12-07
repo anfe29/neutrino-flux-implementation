@@ -1,0 +1,76 @@
+target stage: 911681 exit hadrons (197458 tertiaries), 4 decay copies, 0.4s
+NA61 pseudo-data: 98 bins, 8 uncovered parameters
+grid: 27 configurations, kernel 1680 rows x 7 positions x 60 bins, 1.75s per configuration
+
+T1 separability at the nominal configuration: fold - direct, exactly, with its statistical error
+  p, angle; mixed ancestry       rows=  280  chi2/ndf= 36.85   residual rms = 0.106 x HP sigma
+  p, angle, z; mixed ancestry    rows=  840  chi2/ndf= 23.27   residual rms = 0.091 x HP sigma
+  p, angle, z; split ancestry    rows= 1680  chi2/ndf= 31.55   residual rms = 0.084 x HP sigma
+  2x finer p, angle; split       rows= 6720  chi2/ndf=  7.03   residual rms = 0.050 x HP sigma
+  4x finer p, angle; split       rows=26880  chi2/ndf=  2.94   residual rms = 0.039 x HP sigma
+  (median MC statistical error per flux bin: 0.0077)
+
+T2 hold-out configurations (morph vs direct re-tracking)
+  morph + fold time per configuration: 0.92s
+  config (I, hx mm, dz mm)  shift rms | residual rel rms (chi2/ndf) per method: kernel moment morph | kernel vertical | total-flux moment morph | linear +-1 sigma | kernel hybrid
+  (0.978, -0.0, +6.1)   0.0387 | 0.0099 (1.26) | 0.0076 (1.03) | 0.0083 (2.15) | 0.0128 (1.11) | 0.0084 (1.18)
+  (0.972, -2.1, +25.7)   0.0769 | 0.0134 (1.40) | 0.0091 (0.62) | 0.0102 (1.37) | 0.0179 (3.25) | 0.0119 (1.17)
+  (0.974, -2.2, +26.9)   0.0777 | 0.0122 (1.32) | 0.0079 (0.57) | 0.0092 (1.56) | 0.0181 (3.28) | 0.0107 (1.12)
+  (1.007, -0.8, +0.7)   0.0289 | 0.0131 (3.47) | 0.0100 (1.72) | 0.0094 (1.34) | 0.0100 (1.06) | 0.0107 (3.09)
+  (1.010, -1.3, -21.7)   0.0503 | 0.0125 (2.67) | 0.0087 (0.82) | 0.0095 (1.22) | 0.0152 (1.60) | 0.0115 (2.30)
+  (1.017, +1.0, +0.7)   0.0376 | 0.0145 (2.68) | 0.0107 (1.20) | 0.0120 (9.61) | 0.0133 (1.26) | 0.0127 (2.28)
+  (1.019, +0.3, +28.9)   0.0256 | 0.0117 (2.50) | 0.0084 (1.76) | 0.0097 (10.31) | 0.0114 (0.88) | 0.0095 (2.25)
+  (0.982, +0.3, -1.0)   0.0323 | 0.0147 (2.17) | 0.0086 (1.52) | 0.0109 (5.30) | 0.0101 (1.05) | 0.0113 (1.89)
+  (0.991, +0.5, -15.9)   0.0293 | 0.0149 (3.48) | 0.0092 (1.80) | 0.0101 (4.47) | 0.0100 (0.98) | 0.0122 (2.68)
+  (1.018, +2.2, -22.3)   0.0818 | 0.0126 (1.66) | 0.0088 (0.58) | 0.0122 (8.14) | 0.0196 (2.79) | 0.0105 (1.37)
+  (0.998, -1.3, -25.0)   0.0403 | 0.0131 (2.86) | 0.0092 (0.89) | 0.0104 (1.58) | 0.0121 (1.09) | 0.0126 (2.43)
+  (1.024, -0.4, -21.1)   0.0555 | 0.0090 (1.22) | 0.0074 (0.79) | 0.0087 (0.81) | 0.0179 (1.88) | 0.0084 (1.13)
+  (1.030, +3.0, +30.0)   0.0847 | 0.0038 (0.15) | 0.0038 (0.15) | 0.0000 (0.00) | 0.0265 (3.82) | 0.0038 (0.15)
+  (0.970, -3.0, +30.0)   0.0947 | 0.0038 (0.15) | 0.0038 (0.15) | 0.0000 (0.00) | 0.0233 (5.41) | 0.0038 (0.15)
+  (1.000, +1.5, +0.0)   0.0459 | 0.0169 (3.11) | 0.0113 (1.16) | 0.0144 (11.96) | 0.0131 (1.58) | 0.0141 (2.43)
+  (1.000, +0.0, -15.0)   0.0177 | 0.0098 (4.52) | 0.0096 (4.22) | 0.0089 (3.46) | 0.0107 (0.77) | 0.0104 (4.28)
+  kernel moment morph      median rel rms=0.0126  worst=0.0169  unexplained=0.210  chi2/ndf median=2.33 worst=4.52
+  kernel vertical          median rel rms=0.0088  worst=0.0113  unexplained=0.144  chi2/ndf median=0.96 worst=4.22
+  total-flux moment morph  median rel rms=0.0096  worst=0.0144  unexplained=0.122  chi2/ndf median=1.87 worst=11.96
+  linear +-1 sigma         median rel rms=0.0132  worst=0.0265  unexplained=0.162  chi2/ndf median=1.42 worst=5.41
+  kernel hybrid            median rel rms=0.0107  worst=0.0141  unexplained=0.206  chi2/ndf median=2.07 worst=4.28
+
+T2b wide horn-current scan (grid I = 0.80, 1.00, 1.20; others nominal)
+  I=0.85  shift 0.256 | kernel moment morph: 0.0437 (12.22) | kernel vertical: 0.0530 (14.08) | total-flux moment morph: 0.0522 (15.12) | linear +-1 sigma: 0.0933 (83.20) | kernel hybrid: 0.0561 (9.46)
+  I=0.90  shift 0.163 | kernel moment morph: 0.0477 (21.56) | kernel vertical: 0.0599 (30.68) | total-flux moment morph: 0.0534 (38.06) | linear +-1 sigma: 0.0609 (46.57) | kernel hybrid: 0.0609 (18.55)
+  I=1.10  shift 0.134 | kernel moment morph: 0.0474 (19.03) | kernel vertical: 0.0373 (21.62) | total-flux moment morph: 0.0483 (39.08) | linear +-1 sigma: 0.0537 (45.26) | kernel hybrid: 0.0377 (15.14)
+  I=1.15  shift 0.196 | kernel moment morph: 0.0412 (10.21) | kernel vertical: 0.0328 (9.86) | total-flux moment morph: 0.0384 (24.02) | linear +-1 sigma: 0.0875 (81.82) | kernel hybrid: 0.0330 (7.47)
+
+T3 HP throws through the morphed kernel vs direct, at hold-out configurations
+  (0.998, -1.3 mm, -25.0 mm): throw-shift error rms 0.067 sigma, sd(morph)/sd(direct) median 0.998 [0.933, 1.073]
+  (1.024, -0.4 mm, -21.1 mm): throw-shift error rms 0.066 sigma, sd(morph)/sd(direct) median 0.998 [0.913, 1.077]
+
+T4 coverage: NA61-only vs NA61 + uncovered parameters (nominal configuration)
+     0 m  peak 3.05 GeV: sd/flux NA61-only 0.028, full 0.126;  rms pull of pseudo-truth: NA61-only 1.50, full 0.36
+     5 m  peak 2.08 GeV: sd/flux NA61-only 0.028, full 0.140;  rms pull of pseudo-truth: NA61-only 0.91, full 0.24
+    10 m  peak 1.12 GeV: sd/flux NA61-only 0.029, full 0.141;  rms pull of pseudo-truth: NA61-only 0.66, full 0.22
+    15 m  peak 0.89 GeV: sd/flux NA61-only 0.029, full 0.149;  rms pull of pseudo-truth: NA61-only 0.71, full 0.24
+    20 m  peak 0.66 GeV: sd/flux NA61-only 0.029, full 0.153;  rms pull of pseudo-truth: NA61-only 0.87, full 0.26
+    25 m  peak 0.48 GeV: sd/flux NA61-only 0.029, full 0.157;  rms pull of pseudo-truth: NA61-only 1.13, full 0.30
+    30 m  peak 0.38 GeV: sd/flux NA61-only 0.029, full 0.161;  rms pull of pseudo-truth: NA61-only 1.37, full 0.33
+
+T5 positivity of Gaussian throws
+  Gaussian: 0.0% of throws have >=1 negative NA61 bin (0.00% of bins on average)
+  log-normal: flux sd / Gaussian sd median 0.964
+
+T6 eigenvector (Hessian) propagation vs throws
+  NA61 block: sd(linear)/sd(throws) median 0.992 [0.978, 1.027]
+  full:       sd(linear)/sd(throws) median 0.998 [0.975, 1.085]
+  10 of 98 NA61 eigenvectors carry 99% of the flux variance (ordered by flux impact)
+  (throw-sampling precision on an sd with 500 throws: ~0.032)
+
+T7 DUNE-PRISM-style linear combination at hold-out configurations
+  (0.978, -0.0, +6.1): change of combined flux 0.0083, morph residual 0.0012, linear residual 0.0010 (fraction of target peak)
+  (0.972, -2.1, +25.7): change of combined flux 0.0209, morph residual 0.0029, linear residual 0.0036 (fraction of target peak)
+  (0.974, -2.2, +26.9): change of combined flux 0.0213, morph residual 0.0030, linear residual 0.0037 (fraction of target peak)
+  (1.007, -0.8, +0.7): change of combined flux 0.0076, morph residual 0.0019, linear residual 0.0012 (fraction of target peak)
+  (1.000, +1.5, +0.0): change of combined flux 0.0132, morph residual 0.0029, linear residual 0.0019 (fraction of target peak)
+  (1.000, +0.0, -15.0): change of combined flux 0.0022, morph residual 0.0007, linear residual 0.0004 (fraction of target peak)
+  PRISM coefficients (0..30 m): [  152.519  -815.349  6009.705  2501.191 -2149.002  1329.853    -7.327]
+
+figures written to results/

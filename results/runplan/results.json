@@ -1,0 +1,1597 @@
+{
+ "config": {
+  "N_hadrons": 150000,
+  "copies": 3,
+  "K_snowstorm": 16,
+  "N_list": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   8,
+   11,
+   16
+  ],
+  "exposures": [
+   1000000.0,
+   100000000.0
+  ]
+ },
+ "scan": {
+  "1e+06|1|F": {
+   "FD bins": {
+    "chi2": 40.8647155504518,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": 1.3624030398938063,
+    "rel_sd": 0.018917231324736543,
+    "sd_over_thin_only": 0.7840555205903558
+   },
+   "PRISM residual": {
+    "chi2": 13.435467646297163,
+    "modes": 15,
+    "max_bias_over_peak": 0.03763079704712488,
+    "sd_over_peak": 0.002448495389291475
+   },
+   "xsec shape error": 0.09791353935185763,
+   "beam chi2": 19.537827396380386,
+   "nd_chi2_per_bin": 1.5541875753887089,
+   "positions": [
+    0.0
+   ],
+   "prism_match_rms_over_peak": 0.027007524922606968,
+   "prism_coeff_norm": 1.0096958186221483,
+   "prism_stat_noise_median": 0.007203042627061114,
+   "iters": 8
+  },
+  "1e+06|1|X": {
+   "FD bins": {
+    "chi2": 14.135950752162659,
+    "modes": 22
+   },
+   "FD 1-5 GeV": {
+    "pull": 0.11511577072606566,
+    "rel_sd": 0.023630340808552423,
+    "sd_over_thin_only": 0.9793980337994903
+   },
+   "PRISM residual": {
+    "chi2": 8.663854583789117,
+    "modes": 15,
+    "max_bias_over_peak": 0.03253445956622399,
+    "sd_over_peak": 0.002362969383683808
+   },
+   "xsec shape error": 0.045527669723566366,
+   "beam chi2": 7.8308071533975045,
+   "nd_chi2_per_bin": 0.5763350408613708,
+   "positions": [
+    0.0
+   ],
+   "prism_match_rms_over_peak": 0.027007524922606968,
+   "prism_coeff_norm": 1.0096958186221483,
+   "prism_stat_noise_median": 0.007203042627061114,
+   "iters": 3
+  },
+  "1e+06|1|XC": {
+   "FD bins": {
+    "chi2": 13.676930055088027,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": 0.0273115457808315,
+    "rel_sd": 0.021358506553242777,
+    "sd_over_thin_only": 0.8852381560052902
+   },
+   "PRISM residual": {
+    "chi2": 8.606658282524993,
+    "modes": 15,
+    "max_bias_over_peak": 0.03178439430420997,
+    "sd_over_peak": 0.002348151000162736
+   },
+   "xsec shape error": 0.04137733575769202,
+   "beam chi2": 7.949965170229368,
+   "nd_chi2_per_bin": 0.5765694678315467,
+   "positions": [
+    0.0
+   ],
+   "prism_match_rms_over_peak": 0.027007524922606968,
+   "prism_coeff_norm": 1.0096958186221483,
+   "prism_stat_noise_median": 0.007203042627061114,
+   "iters": 3
+  },
+  "1e+06|2|F": {
+   "FD bins": {
+    "chi2": 43.07599394288525,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": 0.6916249864938329,
+    "rel_sd": 0.018461053329923368,
+    "sd_over_thin_only": 0.7651484792233977
+   },
+   "PRISM residual": {
+    "chi2": 16.174309934854236,
+    "modes": 15,
+    "max_bias_over_peak": 0.040731225822342294,
+    "sd_over_peak": 0.002428741711939132
+   },
+   "xsec shape error": 0.09791353935185763,
+   "beam chi2": 11.080048555025233,
+   "nd_chi2_per_bin": 1.4232613923065431,
+   "positions": [
+    0.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.026816773378710242,
+   "prism_coeff_norm": 1.0081862712903946,
+   "prism_stat_noise_median": 0.013890527481281964,
+   "iters": 8
+  },
+  "1e+06|2|X": {
+   "FD bins": {
+    "chi2": 13.975383364896434,
+    "modes": 22
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.13701604879621462,
+    "rel_sd": 0.022544841006795453,
+    "sd_over_thin_only": 0.9344077232430832
+   },
+   "PRISM residual": {
+    "chi2": 9.26134734981832,
+    "modes": 15,
+    "max_bias_over_peak": 0.0327306383520658,
+    "sd_over_peak": 0.002366992841524253
+   },
+   "xsec shape error": 0.029091578441104552,
+   "beam chi2": 7.654252482988149,
+   "nd_chi2_per_bin": 0.36506256358901357,
+   "positions": [
+    0.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.026816773378710242,
+   "prism_coeff_norm": 1.0081862712903946,
+   "prism_stat_noise_median": 0.013890527481281964,
+   "iters": 3
+  },
+  "1e+06|2|XC": {
+   "FD bins": {
+    "chi2": 13.61650789196006,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.1793418301344917,
+    "rel_sd": 0.02060282965518858,
+    "sd_over_thin_only": 0.8539178938838858
+   },
+   "PRISM residual": {
+    "chi2": 9.19966426830566,
+    "modes": 15,
+    "max_bias_over_peak": 0.03204466797373253,
+    "sd_over_peak": 0.002355714288767133
+   },
+   "xsec shape error": 0.022474609255378027,
+   "beam chi2": 7.744258555837594,
+   "nd_chi2_per_bin": 0.364136612506571,
+   "positions": [
+    0.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.026816773378710242,
+   "prism_coeff_norm": 1.0081862712903946,
+   "prism_stat_noise_median": 0.013890527481281964,
+   "iters": 3
+  },
+  "1e+06|3|F": {
+   "FD bins": {
+    "chi2": 43.84892415627825,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": 0.11667297827264152,
+    "rel_sd": 0.0182170456888056,
+    "sd_over_thin_only": 0.7550351843759403
+   },
+   "PRISM residual": {
+    "chi2": 17.044486782784805,
+    "modes": 15,
+    "max_bias_over_peak": 0.043443196631975906,
+    "sd_over_peak": 0.0023542097766226138
+   },
+   "xsec shape error": 0.09791353935185763,
+   "beam chi2": 2.959956515214185,
+   "nd_chi2_per_bin": 1.5362093678594422,
+   "positions": [
+    0.0,
+    16.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.026804990550457812,
+   "prism_coeff_norm": 1.008164283277375,
+   "prism_stat_noise_median": 0.017012498255821806,
+   "iters": 5
+  },
+  "1e+06|3|X": {
+   "FD bins": {
+    "chi2": 14.182666722131462,
+    "modes": 22
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.15556393387791925,
+    "rel_sd": 0.02255557057974229,
+    "sd_over_thin_only": 0.9348524279019276
+   },
+   "PRISM residual": {
+    "chi2": 9.045865463374017,
+    "modes": 15,
+    "max_bias_over_peak": 0.03135061500955156,
+    "sd_over_peak": 0.0023536229330054993
+   },
+   "xsec shape error": 0.02273657036711593,
+   "beam chi2": 6.013151522052226,
+   "nd_chi2_per_bin": 0.2791958692516802,
+   "positions": [
+    0.0,
+    16.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.026804990550457812,
+   "prism_coeff_norm": 1.008164283277375,
+   "prism_stat_noise_median": 0.017012498255821806,
+   "iters": 3
+  },
+  "1e+06|3|XC": {
+   "FD bins": {
+    "chi2": 13.895269963229737,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.180522678110214,
+    "rel_sd": 0.020590586439284218,
+    "sd_over_thin_only": 0.8534104538227686
+   },
+   "PRISM residual": {
+    "chi2": 9.038589790318975,
+    "modes": 15,
+    "max_bias_over_peak": 0.030947682056238875,
+    "sd_over_peak": 0.0023467316096805685
+   },
+   "xsec shape error": 0.017544811773757753,
+   "beam chi2": 6.1595305695707125,
+   "nd_chi2_per_bin": 0.2792813685091405,
+   "positions": [
+    0.0,
+    16.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.026804990550457812,
+   "prism_coeff_norm": 1.008164283277375,
+   "prism_stat_noise_median": 0.017012498255821806,
+   "iters": 3
+  },
+  "1e+06|4|F": {
+   "FD bins": {
+    "chi2": 46.40217933095975,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.25804076512101426,
+    "rel_sd": 0.018047207658309975,
+    "sd_over_thin_only": 0.7479959700675461
+   },
+   "PRISM residual": {
+    "chi2": 17.481073402146215,
+    "modes": 16,
+    "max_bias_over_peak": 0.043366045520206,
+    "sd_over_peak": 0.0023457441468045276
+   },
+   "xsec shape error": 0.09791353935185763,
+   "beam chi2": 3.997279956526985,
+   "nd_chi2_per_bin": 1.4279216371425252,
+   "positions": [
+    0.0,
+    10.0,
+    20.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.026073197582106626,
+   "prism_coeff_norm": 1.0031452828294871,
+   "prism_stat_noise_median": 0.019599403284278543,
+   "iters": 5
+  },
+  "1e+06|4|X": {
+   "FD bins": {
+    "chi2": 13.984695270459426,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.1947212664664791,
+    "rel_sd": 0.0223431873078737,
+    "sd_over_thin_only": 0.9260498566413082
+   },
+   "PRISM residual": {
+    "chi2": 9.016538710559981,
+    "modes": 16,
+    "max_bias_over_peak": 0.030961757542142358,
+    "sd_over_peak": 0.0023505400539979384
+   },
+   "xsec shape error": 0.02271359186240698,
+   "beam chi2": 6.185105432745733,
+   "nd_chi2_per_bin": 0.27903545265833396,
+   "positions": [
+    0.0,
+    10.0,
+    20.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.026073197582106626,
+   "prism_coeff_norm": 1.0031452828294871,
+   "prism_stat_noise_median": 0.019599403284278543,
+   "iters": 3
+  },
+  "1e+06|4|XC": {
+   "FD bins": {
+    "chi2": 13.886111287182214,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.22171803793138198,
+    "rel_sd": 0.020438515740183853,
+    "sd_over_thin_only": 0.8471076355560295
+   },
+   "PRISM residual": {
+    "chi2": 9.078976232282795,
+    "modes": 16,
+    "max_bias_over_peak": 0.030753278008037857,
+    "sd_over_peak": 0.0023488129968322093
+   },
+   "xsec shape error": 0.020715238136859028,
+   "beam chi2": 6.358567268389249,
+   "nd_chi2_per_bin": 0.2783879639859251,
+   "positions": [
+    0.0,
+    10.0,
+    20.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.026073197582106626,
+   "prism_coeff_norm": 1.0031452828294871,
+   "prism_stat_noise_median": 0.019599403284278543,
+   "iters": 3
+  },
+  "1e+06|6|F": {
+   "FD bins": {
+    "chi2": 53.768463623069586,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.3247316077691218,
+    "rel_sd": 0.01792347045503958,
+    "sd_over_thin_only": 0.7428674797688783
+   },
+   "PRISM residual": {
+    "chi2": 22.515281302399437,
+    "modes": 22,
+    "max_bias_over_peak": 0.04565488280976917,
+    "sd_over_peak": 0.0024137989828769543
+   },
+   "xsec shape error": 0.09791353935185763,
+   "beam chi2": 6.587886811128131,
+   "nd_chi2_per_bin": 1.0749031950680972,
+   "positions": [
+    0.0,
+    6.0,
+    12.0,
+    18.0,
+    24.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.02567349030087272,
+   "prism_coeff_norm": 0.9969298846464261,
+   "prism_stat_noise_median": 0.023732057939690555,
+   "iters": 7
+  },
+  "1e+06|6|X": {
+   "FD bins": {
+    "chi2": 13.499986472627501,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.11891608417748875,
+    "rel_sd": 0.02248448729913348,
+    "sd_over_thin_only": 0.9319062653464094
+   },
+   "PRISM residual": {
+    "chi2": 13.89393091165475,
+    "modes": 22,
+    "max_bias_over_peak": 0.030978736595115026,
+    "sd_over_peak": 0.002529075106605271
+   },
+   "xsec shape error": 0.012570773854565957,
+   "beam chi2": 7.014177936985069,
+   "nd_chi2_per_bin": 0.2797540037219431,
+   "positions": [
+    0.0,
+    6.0,
+    12.0,
+    18.0,
+    24.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.02567349030087272,
+   "prism_coeff_norm": 0.9969298846464261,
+   "prism_stat_noise_median": 0.023732057939690555,
+   "iters": 4
+  },
+  "1e+06|6|XC": {
+   "FD bins": {
+    "chi2": 13.543788453481122,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.17578211507215247,
+    "rel_sd": 0.02051061077712977,
+    "sd_over_thin_only": 0.8500957320038801
+   },
+   "PRISM residual": {
+    "chi2": 13.948294831430093,
+    "modes": 22,
+    "max_bias_over_peak": 0.031318711291580446,
+    "sd_over_peak": 0.0025236723656538755
+   },
+   "xsec shape error": 0.012096099086823868,
+   "beam chi2": 6.862443368889389,
+   "nd_chi2_per_bin": 0.27880236327255725,
+   "positions": [
+    0.0,
+    6.0,
+    12.0,
+    18.0,
+    24.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.02567349030087272,
+   "prism_coeff_norm": 0.9969298846464261,
+   "prism_stat_noise_median": 0.023732057939690555,
+   "iters": 4
+  },
+  "1e+06|8|F": {
+   "FD bins": {
+    "chi2": 54.85053422177322,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.35150183907947125,
+    "rel_sd": 0.01784699705486849,
+    "sd_over_thin_only": 0.7396979149127332
+   },
+   "PRISM residual": {
+    "chi2": 22.062607035338953,
+    "modes": 23,
+    "max_bias_over_peak": 0.04074928462171709,
+    "sd_over_peak": 0.002993935123654144
+   },
+   "xsec shape error": 0.09791353935185763,
+   "beam chi2": 4.425366418505587,
+   "nd_chi2_per_bin": 0.9405775590613815,
+   "positions": [
+    0.0,
+    4.0,
+    8.0,
+    12.0,
+    18.0,
+    22.0,
+    26.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.025047798621891777,
+   "prism_coeff_norm": 1.011703511951554,
+   "prism_stat_noise_median": 0.027794109529020304,
+   "iters": 7
+  },
+  "1e+06|8|X": {
+   "FD bins": {
+    "chi2": 13.887246628097987,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.24265923234415374,
+    "rel_sd": 0.022316129409087185,
+    "sd_over_thin_only": 0.9249283978741683
+   },
+   "PRISM residual": {
+    "chi2": 11.72861238588244,
+    "modes": 23,
+    "max_bias_over_peak": 0.029515824356138937,
+    "sd_over_peak": 0.0029928771799601433
+   },
+   "xsec shape error": 0.01541790425634329,
+   "beam chi2": 6.882509075464188,
+   "nd_chi2_per_bin": 0.29555227379274424,
+   "positions": [
+    0.0,
+    4.0,
+    8.0,
+    12.0,
+    18.0,
+    22.0,
+    26.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.025047798621891777,
+   "prism_coeff_norm": 1.011703511951554,
+   "prism_stat_noise_median": 0.027794109529020304,
+   "iters": 15
+  },
+  "1e+06|8|XC": {
+   "FD bins": {
+    "chi2": 13.807766507626454,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.27036158572237873,
+    "rel_sd": 0.020407323782085394,
+    "sd_over_thin_only": 0.8458148339549232
+   },
+   "PRISM residual": {
+    "chi2": 11.718019353411522,
+    "modes": 23,
+    "max_bias_over_peak": 0.0294087708274298,
+    "sd_over_peak": 0.0029923847820013316
+   },
+   "xsec shape error": 0.014061474489954592,
+   "beam chi2": 7.07900328960835,
+   "nd_chi2_per_bin": 0.29507722649051304,
+   "positions": [
+    0.0,
+    4.0,
+    8.0,
+    12.0,
+    18.0,
+    22.0,
+    26.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.025047798621891777,
+   "prism_coeff_norm": 1.011703511951554,
+   "prism_stat_noise_median": 0.027794109529020304,
+   "iters": 15
+  },
+  "1e+06|11|F": {
+   "FD bins": {
+    "chi2": 56.387430393696114,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.4731438475170979,
+    "rel_sd": 0.017769432578246418,
+    "sd_over_thin_only": 0.7364831286127044
+   },
+   "PRISM residual": {
+    "chi2": 23.95584345824968,
+    "modes": 24,
+    "max_bias_over_peak": 0.041717626935223164,
+    "sd_over_peak": 0.0032243788529679636
+   },
+   "xsec shape error": 0.09791353935185763,
+   "beam chi2": 6.57690282466052,
+   "nd_chi2_per_bin": 0.6985584948303253,
+   "positions": [
+    0.0,
+    4.0,
+    6.0,
+    8.0,
+    12.0,
+    16.0,
+    18.0,
+    20.0,
+    24.0,
+    28.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.024671004718463507,
+   "prism_coeff_norm": 1.0221177276609197,
+   "prism_stat_noise_median": 0.03272767929348496,
+   "iters": 6
+  },
+  "1e+06|11|X": {
+   "FD bins": {
+    "chi2": 13.733210113264073,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.18872282993287723,
+    "rel_sd": 0.022369882751251964,
+    "sd_over_thin_only": 0.927156292852614
+   },
+   "PRISM residual": {
+    "chi2": 14.790330077719501,
+    "modes": 24,
+    "max_bias_over_peak": 0.030117106104017872,
+    "sd_over_peak": 0.0032661106453929158
+   },
+   "xsec shape error": 0.012874917743806245,
+   "beam chi2": 8.254309299733695,
+   "nd_chi2_per_bin": 0.2300093037878311,
+   "positions": [
+    0.0,
+    4.0,
+    6.0,
+    8.0,
+    12.0,
+    16.0,
+    18.0,
+    20.0,
+    24.0,
+    28.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.024671004718463507,
+   "prism_coeff_norm": 1.0221177276609197,
+   "prism_stat_noise_median": 0.03272767929348496,
+   "iters": 7
+  },
+  "1e+06|11|XC": {
+   "FD bins": {
+    "chi2": 13.72668489835895,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.22805869098973228,
+    "rel_sd": 0.020434563206702897,
+    "sd_over_thin_only": 0.8469438163563348
+   },
+   "PRISM residual": {
+    "chi2": 14.834216530196798,
+    "modes": 24,
+    "max_bias_over_peak": 0.030168574812341253,
+    "sd_over_peak": 0.0032612243151704727
+   },
+   "xsec shape error": 0.012120629204000677,
+   "beam chi2": 8.621551743664922,
+   "nd_chi2_per_bin": 0.22953021484428868,
+   "positions": [
+    0.0,
+    4.0,
+    6.0,
+    8.0,
+    12.0,
+    16.0,
+    18.0,
+    20.0,
+    24.0,
+    28.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.024671004718463507,
+   "prism_coeff_norm": 1.0221177276609197,
+   "prism_stat_noise_median": 0.03272767929348496,
+   "iters": 7
+  },
+  "1e+06|16|F": {
+   "FD bins": {
+    "chi2": 60.75770765746607,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.33959420144209934,
+    "rel_sd": 0.01776944372523332,
+    "sd_over_thin_only": 0.7364835906177657
+   },
+   "PRISM residual": {
+    "chi2": 20.346951981482622,
+    "modes": 23,
+    "max_bias_over_peak": 0.04109734953790674,
+    "sd_over_peak": 0.0030184174624880915
+   },
+   "xsec shape error": 0.09791353935185763,
+   "beam chi2": 4.133002316017661,
+   "nd_chi2_per_bin": 0.548011244007234,
+   "positions": [
+    0.0,
+    2.0,
+    4.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0,
+    14.0,
+    16.0,
+    18.0,
+    20.0,
+    22.0,
+    24.0,
+    26.0,
+    28.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.018826671440228,
+   "prism_coeff_norm": 1.2246578330386932,
+   "prism_stat_noise_median": 0.04846826028085328,
+   "iters": 6
+  },
+  "1e+06|16|X": {
+   "FD bins": {
+    "chi2": 13.885133371038078,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.2283905238622206,
+    "rel_sd": 0.022322578450891133,
+    "sd_over_thin_only": 0.925195688935006
+   },
+   "PRISM residual": {
+    "chi2": 13.557065474681586,
+    "modes": 23,
+    "max_bias_over_peak": 0.027447908849223865,
+    "sd_over_peak": 0.003084382202535454
+   },
+   "xsec shape error": 0.013457470264507367,
+   "beam chi2": 8.440226085873064,
+   "nd_chi2_per_bin": 0.17595689563040603,
+   "positions": [
+    0.0,
+    2.0,
+    4.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0,
+    14.0,
+    16.0,
+    18.0,
+    20.0,
+    22.0,
+    24.0,
+    26.0,
+    28.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.018826671440228,
+   "prism_coeff_norm": 1.2246578330386932,
+   "prism_stat_noise_median": 0.04846826028085328,
+   "iters": 5
+  },
+  "1e+06|16|XC": {
+   "FD bins": {
+    "chi2": 13.882995322554494,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.2647427552496964,
+    "rel_sd": 0.020402938195258256,
+    "sd_over_thin_only": 0.8456330661526577
+   },
+   "PRISM residual": {
+    "chi2": 13.570941039943468,
+    "modes": 23,
+    "max_bias_over_peak": 0.027538322720806686,
+    "sd_over_peak": 0.0030820465943051938
+   },
+   "xsec shape error": 0.01258984928930282,
+   "beam chi2": 8.771966846102787,
+   "nd_chi2_per_bin": 0.17573994292415876,
+   "positions": [
+    0.0,
+    2.0,
+    4.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0,
+    14.0,
+    16.0,
+    18.0,
+    20.0,
+    22.0,
+    24.0,
+    26.0,
+    28.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.018826671440228,
+   "prism_coeff_norm": 1.2246578330386932,
+   "prism_stat_noise_median": 0.04846826028085328,
+   "iters": 5
+  },
+  "1e+08|1|F": {
+   "FD bins": {
+    "chi2": 41.84864661795228,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": 1.3429181925203801,
+    "rel_sd": 0.018895054739490894,
+    "sd_over_thin_only": 0.7831363758280375
+   },
+   "PRISM residual": {
+    "chi2": 13.397461511127862,
+    "modes": 15,
+    "max_bias_over_peak": 0.03752424086205064,
+    "sd_over_peak": 0.0024450324817303333
+   },
+   "xsec shape error": 0.09791353935185763,
+   "beam chi2": 22.051117222183723,
+   "nd_chi2_per_bin": 1.6458844076893697,
+   "positions": [
+    0.0
+   ],
+   "prism_match_rms_over_peak": 0.027007524922606968,
+   "prism_coeff_norm": 1.0096958186221483,
+   "prism_stat_noise_median": 0.0007203042627061113,
+   "iters": 8
+  },
+  "1e+08|1|X": {
+   "FD bins": {
+    "chi2": 14.158911303335886,
+    "modes": 22
+   },
+   "FD 1-5 GeV": {
+    "pull": 0.11004021643881151,
+    "rel_sd": 0.023618104624386148,
+    "sd_over_thin_only": 0.978890885180232
+   },
+   "PRISM residual": {
+    "chi2": 8.694857783167226,
+    "modes": 15,
+    "max_bias_over_peak": 0.03253446562983241,
+    "sd_over_peak": 0.0023627152279116297
+   },
+   "xsec shape error": 0.04223962086873064,
+   "beam chi2": 7.782514880041206,
+   "nd_chi2_per_bin": 0.642126430215406,
+   "positions": [
+    0.0
+   ],
+   "prism_match_rms_over_peak": 0.027007524922606968,
+   "prism_coeff_norm": 1.0096958186221483,
+   "prism_stat_noise_median": 0.0007203042627061113,
+   "iters": 3
+  },
+  "1e+08|1|XC": {
+   "FD bins": {
+    "chi2": 13.686904374288092,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": 0.023306527045619627,
+    "rel_sd": 0.021349717735155708,
+    "sd_over_thin_only": 0.8848738890984507
+   },
+   "PRISM residual": {
+    "chi2": 8.626844101048311,
+    "modes": 15,
+    "max_bias_over_peak": 0.03176431316025479,
+    "sd_over_peak": 0.002348107920314783
+   },
+   "xsec shape error": 0.03751095591287243,
+   "beam chi2": 7.898190674645812,
+   "nd_chi2_per_bin": 0.6427263892612556,
+   "positions": [
+    0.0
+   ],
+   "prism_match_rms_over_peak": 0.027007524922606968,
+   "prism_coeff_norm": 1.0096958186221483,
+   "prism_stat_noise_median": 0.0007203042627061113,
+   "iters": 3
+  },
+  "1e+08|2|F": {
+   "FD bins": {
+    "chi2": 53.6514438226198,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.5566035055479762,
+    "rel_sd": 0.017708619877670192,
+    "sd_over_thin_only": 0.7339626470057341
+   },
+   "PRISM residual": {
+    "chi2": 21.378129007826118,
+    "modes": 15,
+    "max_bias_over_peak": 0.04051864750351207,
+    "sd_over_peak": 0.002383940797669207
+   },
+   "xsec shape error": 0.09791353935185763,
+   "beam chi2": 23.12785443170569,
+   "nd_chi2_per_bin": 2.5180104323347496,
+   "positions": [
+    0.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.026816773378710242,
+   "prism_coeff_norm": 1.0081862712903946,
+   "prism_stat_noise_median": 0.001389052748128196,
+   "iters": 10
+  },
+  "1e+08|2|X": {
+   "FD bins": {
+    "chi2": 13.645961917534564,
+    "modes": 22
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.35921409868707727,
+    "rel_sd": 0.021623628726294884,
+    "sd_over_thin_only": 0.8962265770825649
+   },
+   "PRISM residual": {
+    "chi2": 9.1805240920562,
+    "modes": 15,
+    "max_bias_over_peak": 0.03138651640948327,
+    "sd_over_peak": 0.002355768565172943
+   },
+   "xsec shape error": 0.021209926799718126,
+   "beam chi2": 7.925201257767607,
+   "nd_chi2_per_bin": 0.6511808048950863,
+   "positions": [
+    0.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.026816773378710242,
+   "prism_coeff_norm": 1.0081862712903946,
+   "prism_stat_noise_median": 0.001389052748128196,
+   "iters": 3
+  },
+  "1e+08|2|XC": {
+   "FD bins": {
+    "chi2": 13.526683074131322,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.3750006117787998,
+    "rel_sd": 0.01993137094997556,
+    "sd_over_thin_only": 0.8260881921884634
+   },
+   "PRISM residual": {
+    "chi2": 9.22237298793685,
+    "modes": 15,
+    "max_bias_over_peak": 0.031158706224759646,
+    "sd_over_peak": 0.0023488591144605344
+   },
+   "xsec shape error": 0.018455664385331517,
+   "beam chi2": 8.107169468328802,
+   "nd_chi2_per_bin": 0.6493170029641898,
+   "positions": [
+    0.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.026816773378710242,
+   "prism_coeff_norm": 1.0081862712903946,
+   "prism_stat_noise_median": 0.001389052748128196,
+   "iters": 3
+  },
+  "1e+08|3|F": {
+   "FD bins": {
+    "chi2": 44.63783013273037,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -1.7548498819268143,
+    "rel_sd": 0.017349158068244382,
+    "sd_over_thin_only": 0.7190641657595295
+   },
+   "PRISM residual": {
+    "chi2": 15.387532263475356,
+    "modes": 15,
+    "max_bias_over_peak": 0.03663248311187626,
+    "sd_over_peak": 0.0023714659250459414
+   },
+   "xsec shape error": 0.09791353935185763,
+   "beam chi2": 52.733081701937124,
+   "nd_chi2_per_bin": 3.794552507677292,
+   "positions": [
+    0.0,
+    16.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.026804990550457812,
+   "prism_coeff_norm": 1.008164283277375,
+   "prism_stat_noise_median": 0.001701249825582181,
+   "iters": 11
+  },
+  "1e+08|3|X": {
+   "FD bins": {
+    "chi2": 13.969404957477895,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.3117475678283905,
+    "rel_sd": 0.021485304725115322,
+    "sd_over_thin_only": 0.8904935131424329
+   },
+   "PRISM residual": {
+    "chi2": 9.116474816836492,
+    "modes": 15,
+    "max_bias_over_peak": 0.030160923684731805,
+    "sd_over_peak": 0.0023449415977838247
+   },
+   "xsec shape error": 0.015741798951008263,
+   "beam chi2": 6.744307496268525,
+   "nd_chi2_per_bin": 0.5876692354479502,
+   "positions": [
+    0.0,
+    16.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.026804990550457812,
+   "prism_coeff_norm": 1.008164283277375,
+   "prism_stat_noise_median": 0.001701249825582181,
+   "iters": 4
+  },
+  "1e+08|3|XC": {
+   "FD bins": {
+    "chi2": 13.852747686748527,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.3292508241928072,
+    "rel_sd": 0.01984102481614711,
+    "sd_over_thin_only": 0.8223436492489496
+   },
+   "PRISM residual": {
+    "chi2": 9.170038241436382,
+    "modes": 15,
+    "max_bias_over_peak": 0.030094577163014936,
+    "sd_over_peak": 0.00234189439965284
+   },
+   "xsec shape error": 0.01418766632906906,
+   "beam chi2": 6.87090297535811,
+   "nd_chi2_per_bin": 0.5871761585225393,
+   "positions": [
+    0.0,
+    16.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.026804990550457812,
+   "prism_coeff_norm": 1.008164283277375,
+   "prism_stat_noise_median": 0.001701249825582181,
+   "iters": 4
+  },
+  "1e+08|4|F": {
+   "FD bins": {
+    "chi2": 41.279281370745615,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -1.8189535677805142,
+    "rel_sd": 0.017218451231888986,
+    "sd_over_thin_only": 0.7136468076449018
+   },
+   "PRISM residual": {
+    "chi2": 26.56439903164779,
+    "modes": 16,
+    "max_bias_over_peak": 0.04709482294566839,
+    "sd_over_peak": 0.0024292813055842026
+   },
+   "xsec shape error": 0.09791353935185763,
+   "beam chi2": 55.89655248394701,
+   "nd_chi2_per_bin": 3.9008378035721036,
+   "positions": [
+    0.0,
+    10.0,
+    20.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.026073197582106626,
+   "prism_coeff_norm": 1.0031452828294871,
+   "prism_stat_noise_median": 0.001959940328427854,
+   "iters": 11
+  },
+  "1e+08|4|X": {
+   "FD bins": {
+    "chi2": 14.418388826160834,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.3767779202395479,
+    "rel_sd": 0.021064041619469065,
+    "sd_over_thin_only": 0.8730335763296347
+   },
+   "PRISM residual": {
+    "chi2": 9.385227207200806,
+    "modes": 16,
+    "max_bias_over_peak": 0.031146369122488134,
+    "sd_over_peak": 0.0023463453138060112
+   },
+   "xsec shape error": 0.019363063285611166,
+   "beam chi2": 8.918747889460986,
+   "nd_chi2_per_bin": 0.6016458547117582,
+   "positions": [
+    0.0,
+    10.0,
+    20.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.026073197582106626,
+   "prism_coeff_norm": 1.0031452828294871,
+   "prism_stat_noise_median": 0.001959940328427854,
+   "iters": 3
+  },
+  "1e+08|4|XC": {
+   "FD bins": {
+    "chi2": 14.359846788995602,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.39919881192650974,
+    "rel_sd": 0.019509687844254168,
+    "sd_over_thin_only": 0.8086108477872128
+   },
+   "PRISM residual": {
+    "chi2": 9.40578599325045,
+    "modes": 16,
+    "max_bias_over_peak": 0.03105272199073347,
+    "sd_over_peak": 0.002345442299503443
+   },
+   "xsec shape error": 0.01887682168529383,
+   "beam chi2": 8.974254226322028,
+   "nd_chi2_per_bin": 0.6014598615461888,
+   "positions": [
+    0.0,
+    10.0,
+    20.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.026073197582106626,
+   "prism_coeff_norm": 1.0031452828294871,
+   "prism_stat_noise_median": 0.001959940328427854,
+   "iters": 3
+  },
+  "1e+08|6|F": {
+   "FD bins": {
+    "chi2": 40.26400779547994,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -2.5002040022089305,
+    "rel_sd": 0.01697287418794272,
+    "sd_over_thin_only": 0.7034684663363323
+   },
+   "PRISM residual": {
+    "chi2": 23.856867146665735,
+    "modes": 22,
+    "max_bias_over_peak": 0.04746672243248413,
+    "sd_over_peak": 0.00235547448340944
+   },
+   "xsec shape error": 0.09791353935185763,
+   "beam chi2": 52.425086523028774,
+   "nd_chi2_per_bin": 3.974961877422998,
+   "positions": [
+    0.0,
+    6.0,
+    12.0,
+    18.0,
+    24.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.02567349030087272,
+   "prism_coeff_norm": 0.9969298846464261,
+   "prism_stat_noise_median": 0.0023732057939690556,
+   "iters": 25
+  },
+  "1e+08|6|X": {
+   "FD bins": {
+    "chi2": 14.08606452340895,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.39221416504664414,
+    "rel_sd": 0.021063245281463812,
+    "sd_over_thin_only": 0.8730005708015763
+   },
+   "PRISM residual": {
+    "chi2": 14.208092371349002,
+    "modes": 22,
+    "max_bias_over_peak": 0.03287946909103203,
+    "sd_over_peak": 0.0023474731514586756
+   },
+   "xsec shape error": 0.014699425356519217,
+   "beam chi2": 12.248992770597237,
+   "nd_chi2_per_bin": 0.764934748136807,
+   "positions": [
+    0.0,
+    6.0,
+    12.0,
+    18.0,
+    24.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.02567349030087272,
+   "prism_coeff_norm": 0.9969298846464261,
+   "prism_stat_noise_median": 0.0023732057939690556,
+   "iters": 9
+  },
+  "1e+08|6|XC": {
+   "FD bins": {
+    "chi2": 14.086767994640784,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.4126045640741821,
+    "rel_sd": 0.019496310125383297,
+    "sd_over_thin_only": 0.8080563863994148
+   },
+   "PRISM residual": {
+    "chi2": 14.215511198186176,
+    "modes": 22,
+    "max_bias_over_peak": 0.032936306367023716,
+    "sd_over_peak": 0.0023464270344569385
+   },
+   "xsec shape error": 0.014232754546374573,
+   "beam chi2": 12.17330862699029,
+   "nd_chi2_per_bin": 0.7644208988402006,
+   "positions": [
+    0.0,
+    6.0,
+    12.0,
+    18.0,
+    24.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.02567349030087272,
+   "prism_coeff_norm": 0.9969298846464261,
+   "prism_stat_noise_median": 0.0023732057939690556,
+   "iters": 8
+  },
+  "1e+08|8|F": {
+   "FD bins": {
+    "chi2": 41.73711972461709,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -2.734023003321058,
+    "rel_sd": 0.016839461824501308,
+    "sd_over_thin_only": 0.6979389732368603
+   },
+   "PRISM residual": {
+    "chi2": 22.32738318603701,
+    "modes": 23,
+    "max_bias_over_peak": 0.041196993629613814,
+    "sd_over_peak": 0.0028003084727202224
+   },
+   "xsec shape error": 0.09791353935185763,
+   "beam chi2": 50.66445268533888,
+   "nd_chi2_per_bin": 3.7232407549894995,
+   "positions": [
+    0.0,
+    4.0,
+    8.0,
+    12.0,
+    18.0,
+    22.0,
+    26.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.025047798621891777,
+   "prism_coeff_norm": 1.011703511951554,
+   "prism_stat_noise_median": 0.00277941095290203,
+   "iters": 5
+  },
+  "1e+08|8|X": {
+   "FD bins": {
+    "chi2": 14.145703309874014,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.5492027058730132,
+    "rel_sd": 0.020867200912343734,
+    "sd_over_thin_only": 0.8648751920264987
+   },
+   "PRISM residual": {
+    "chi2": 11.426668848510856,
+    "modes": 23,
+    "max_bias_over_peak": 0.02820719125836758,
+    "sd_over_peak": 0.0028412319742280247
+   },
+   "xsec shape error": 0.013708256190941568,
+   "beam chi2": 12.972031222407393,
+   "nd_chi2_per_bin": 0.8424345690956048,
+   "positions": [
+    0.0,
+    4.0,
+    8.0,
+    12.0,
+    18.0,
+    22.0,
+    26.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.025047798621891777,
+   "prism_coeff_norm": 1.011703511951554,
+   "prism_stat_noise_median": 0.00277941095290203,
+   "iters": 7
+  },
+  "1e+08|8|XC": {
+   "FD bins": {
+    "chi2": 14.099492066643574,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.5676271116605327,
+    "rel_sd": 0.019340441394036068,
+    "sd_over_thin_only": 0.8015961524887363
+   },
+   "PRISM residual": {
+    "chi2": 11.42742450944007,
+    "modes": 23,
+    "max_bias_over_peak": 0.028219768258740494,
+    "sd_over_peak": 0.0028401507464074012
+   },
+   "xsec shape error": 0.013394987452100318,
+   "beam chi2": 12.94080270393052,
+   "nd_chi2_per_bin": 0.8422975829305402,
+   "positions": [
+    0.0,
+    4.0,
+    8.0,
+    12.0,
+    18.0,
+    22.0,
+    26.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.025047798621891777,
+   "prism_coeff_norm": 1.011703511951554,
+   "prism_stat_noise_median": 0.00277941095290203,
+   "iters": 6
+  },
+  "1e+08|11|F": {
+   "FD bins": {
+    "chi2": 42.72349525333908,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -3.2158745947530782,
+    "rel_sd": 0.016658143002263374,
+    "sd_over_thin_only": 0.6904239187808366
+   },
+   "PRISM residual": {
+    "chi2": 23.651716449031927,
+    "modes": 24,
+    "max_bias_over_peak": 0.03932112934622989,
+    "sd_over_peak": 0.003176360583944793
+   },
+   "xsec shape error": 0.09791353935185763,
+   "beam chi2": 36.37508343901119,
+   "nd_chi2_per_bin": 3.186360543545359,
+   "positions": [
+    0.0,
+    4.0,
+    6.0,
+    8.0,
+    12.0,
+    16.0,
+    18.0,
+    20.0,
+    24.0,
+    28.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.024671004718463507,
+   "prism_coeff_norm": 1.0221177276609197,
+   "prism_stat_noise_median": 0.0032727679293484955,
+   "iters": 6
+  },
+  "1e+08|11|X": {
+   "FD bins": {
+    "chi2": 14.17536204722301,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.5260945911709952,
+    "rel_sd": 0.02084998446186965,
+    "sd_over_thin_only": 0.8641616281435257
+   },
+   "PRISM residual": {
+    "chi2": 14.95526499370204,
+    "modes": 24,
+    "max_bias_over_peak": 0.030440820421626037,
+    "sd_over_peak": 0.0031900299224422537
+   },
+   "xsec shape error": 0.014222864397075855,
+   "beam chi2": 19.66030124129619,
+   "nd_chi2_per_bin": 0.721201377746333,
+   "positions": [
+    0.0,
+    4.0,
+    6.0,
+    8.0,
+    12.0,
+    16.0,
+    18.0,
+    20.0,
+    24.0,
+    28.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.024671004718463507,
+   "prism_coeff_norm": 1.0221177276609197,
+   "prism_stat_noise_median": 0.0032727679293484955,
+   "iters": 7
+  },
+  "1e+08|11|XC": {
+   "FD bins": {
+    "chi2": 14.128090789454237,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.542752317300883,
+    "rel_sd": 0.019322137425861925,
+    "sd_over_thin_only": 0.8008375146601192
+   },
+   "PRISM residual": {
+    "chi2": 14.9236385628313,
+    "modes": 24,
+    "max_bias_over_peak": 0.030263983062367338,
+    "sd_over_peak": 0.0031888173737027927
+   },
+   "xsec shape error": 0.013909924900577166,
+   "beam chi2": 19.517115133979015,
+   "nd_chi2_per_bin": 0.7210303211494424,
+   "positions": [
+    0.0,
+    4.0,
+    6.0,
+    8.0,
+    12.0,
+    16.0,
+    18.0,
+    20.0,
+    24.0,
+    28.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.024671004718463507,
+   "prism_coeff_norm": 1.0221177276609197,
+   "prism_stat_noise_median": 0.0032727679293484955,
+   "iters": 6
+  },
+  "1e+08|16|F": {
+   "FD bins": {
+    "chi2": 46.63760660530574,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -3.3091140845823093,
+    "rel_sd": 0.01660409096051286,
+    "sd_over_thin_only": 0.6881836437106547
+   },
+   "PRISM residual": {
+    "chi2": 20.636628799758427,
+    "modes": 23,
+    "max_bias_over_peak": 0.03868879968185728,
+    "sd_over_peak": 0.002852886690138832
+   },
+   "xsec shape error": 0.09791353935185763,
+   "beam chi2": 36.87691191718237,
+   "nd_chi2_per_bin": 2.898746774886609,
+   "positions": [
+    0.0,
+    2.0,
+    4.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0,
+    14.0,
+    16.0,
+    18.0,
+    20.0,
+    22.0,
+    24.0,
+    26.0,
+    28.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.018826671440228,
+   "prism_coeff_norm": 1.2246578330386932,
+   "prism_stat_noise_median": 0.004846826028085327,
+   "iters": 9
+  },
+  "1e+08|16|X": {
+   "FD bins": {
+    "chi2": 14.495484332674673,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.4880142783919147,
+    "rel_sd": 0.020799503390277644,
+    "sd_over_thin_only": 0.862069357758521
+   },
+   "PRISM residual": {
+    "chi2": 13.464290063133234,
+    "modes": 23,
+    "max_bias_over_peak": 0.02769551850504012,
+    "sd_over_peak": 0.0028702372821814543
+   },
+   "xsec shape error": 0.014152994536144653,
+   "beam chi2": 28.558567985588866,
+   "nd_chi2_per_bin": 0.6284140698504201,
+   "positions": [
+    0.0,
+    2.0,
+    4.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0,
+    14.0,
+    16.0,
+    18.0,
+    20.0,
+    22.0,
+    24.0,
+    26.0,
+    28.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.018826671440228,
+   "prism_coeff_norm": 1.2246578330386932,
+   "prism_stat_noise_median": 0.004846826028085327,
+   "iters": 10
+  },
+  "1e+08|16|XC": {
+   "FD bins": {
+    "chi2": 14.468100820809452,
+    "modes": 23
+   },
+   "FD 1-5 GeV": {
+    "pull": -0.5098003667892281,
+    "rel_sd": 0.01928106873715538,
+    "sd_over_thin_only": 0.7991353558425301
+   },
+   "PRISM residual": {
+    "chi2": 13.431679207795884,
+    "modes": 23,
+    "max_bias_over_peak": 0.02759232254635387,
+    "sd_over_peak": 0.0028702695833348574
+   },
+   "xsec shape error": 0.013891787821349528,
+   "beam chi2": 28.66280500670021,
+   "nd_chi2_per_bin": 0.6282826231518471,
+   "positions": [
+    0.0,
+    2.0,
+    4.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0,
+    14.0,
+    16.0,
+    18.0,
+    20.0,
+    22.0,
+    24.0,
+    26.0,
+    28.0,
+    30.0
+   ],
+   "prism_match_rms_over_peak": 0.018826671440228,
+   "prism_coeff_norm": 1.2246578330386932,
+   "prism_stat_noise_median": 0.004846826028085327,
+   "iters": 9
+  }
+ },
+ "PE": {
+  "2": {
+   "mean": -0.22162904050861326,
+   "rms": 0.7419014335856007,
+   "cover68": 0.8,
+   "prism_chi2_per_mode": 0.6276695272264632
+  },
+  "4": {
+   "mean": -0.3860517627286856,
+   "rms": 0.9355780557496651,
+   "cover68": 0.7,
+   "prism_chi2_per_mode": 0.5912324163705163
+  },
+  "16": {
+   "mean": -0.728085692585686,
+   "rms": 0.8679404256326417,
+   "cover68": 0.7,
+   "prism_chi2_per_mode": 0.5860635534526148
+  }
+ }
+}

@@ -1,0 +1,23 @@
+built: 227560 model exit hadrons, nature 455889 (56s); ND bins 212, FD bins 36
+PRISM: coefficients fitted on the nominal model over 0.5-4 GeV; nominal residual rms / peak of Phi_FD*P = 0.178
+
+== Asimov fits: does the flux model absorb a cross-section distortion? ==
+  [sigma none      1e+05 F ] ND chi2/bin   0.19 | FD 1-5 pull  -0.05 (sd 0.016) | FD/ND pull  -0.61 (sd 0.0022) | FD bins chi2   15.4/23 | PRISM residual chi2   30.3/26, max bias 0.041 of peak (sd 0.016) | theta [-0.61 -0.37  0.04] | xsec shape err 0.000
+  [sigma none      1e+05 X ] ND chi2/bin   0.18 | FD 1-5 pull  +0.05 (sd 0.021) | FD/ND pull  -0.57 (sd 0.0023) | FD bins chi2   15.4/23 | PRISM residual chi2   28.6/26, max bias 0.040 of peak (sd 0.016) | theta [-0.51 -0.4   0.03] | xsec shape err 0.022
+  [sigma none      1e+05 XC] ND chi2/bin   0.18 | FD 1-5 pull  +0.03 (sd 0.019) | FD/ND pull  -0.55 (sd 0.0023) | FD bins chi2   15.4/23 | PRISM residual chi2   29.6/26, max bias 0.040 of peak (sd 0.016) | theta [-0.52 -0.39  0.05] | xsec shape err 0.022
+  [sigma none      1e+08 F ] ND chi2/bin   0.88 | FD 1-5 pull  -0.46 (sd 0.015) | FD/ND pull  -0.56 (sd 0.0022) | FD bins chi2   16.0/23 | PRISM residual chi2   29.6/26, max bias 0.041 of peak (sd 0.015) | theta [-0.88 -0.48 -0.16] | xsec shape err 0.000
+  [sigma none      1e+08 X ] ND chi2/bin   0.85 | FD 1-5 pull  -0.63 (sd 0.019) | FD/ND pull  -0.64 (sd 0.0022) | FD bins chi2   16.6/23 | PRISM residual chi2   29.5/26, max bias 0.042 of peak (sd 0.016) | theta [-0.83 -0.49 -0.26] | xsec shape err 0.024
+  [sigma none      1e+08 XC] ND chi2/bin   0.85 | FD 1-5 pull  -0.60 (sd 0.017) | FD/ND pull  -0.62 (sd 0.0022) | FD bins chi2   16.5/23 | PRISM residual chi2   29.6/26, max bias 0.041 of peak (sd 0.016) | theta [-0.83 -0.49 -0.23] | xsec shape err 0.024
+  [sigma tilt+bump 1e+05 F ] ND chi2/bin   0.80 | FD 1-5 pull  +0.53 (sd 0.016) | FD/ND pull  -2.74 (sd 0.0022) | FD bins chi2   85.5/23 | PRISM residual chi2   43.5/26, max bias 0.055 of peak (sd 0.016) | theta [-0.1  -0.32 -0.27] | xsec shape err 0.111
+  [sigma tilt+bump 1e+05 X ] ND chi2/bin   0.18 | FD 1-5 pull  +0.07 (sd 0.021) | FD/ND pull  -0.61 (sd 0.0023) | FD bins chi2   15.4/23 | PRISM residual chi2   28.4/26, max bias 0.040 of peak (sd 0.016) | theta [-0.48 -0.4   0.01] | xsec shape err 0.026
+  [sigma tilt+bump 1e+05 XC] ND chi2/bin   0.18 | FD 1-5 pull  +0.05 (sd 0.019) | FD/ND pull  -0.58 (sd 0.0023) | FD bins chi2   15.4/23 | PRISM residual chi2   29.5/26, max bias 0.040 of peak (sd 0.016) | theta [-0.48 -0.4   0.03] | xsec shape err 0.025
+  [sigma tilt+bump 1e+08 F ] ND chi2/bin  26.33 | FD 1-5 pull -10.77 (sd 0.013) | FD/ND pull  -2.76 (sd 0.0022) | FD bins chi2  279.6/23 | PRISM residual chi2  157.1/26, max bias 0.113 of peak (sd 0.015) | theta [-3.25 -0.9  -3.89] | xsec shape err 0.111
+  [sigma tilt+bump 1e+08 X ] ND chi2/bin   0.86 | FD 1-5 pull  -0.59 (sd 0.019) | FD/ND pull  -0.68 (sd 0.0022) | FD bins chi2   16.8/23 | PRISM residual chi2   29.3/26, max bias 0.041 of peak (sd 0.016) | theta [-0.86 -0.5  -0.41] | xsec shape err 0.026
+  [sigma tilt+bump 1e+08 XC] ND chi2/bin   0.86 | FD 1-5 pull  -0.56 (sd 0.017) | FD/ND pull  -0.67 (sd 0.0022) | FD bins chi2   16.6/23 | PRISM residual chi2   29.4/26, max bias 0.041 of peak (sd 0.016) | theta [-0.86 -0.49 -0.37] | xsec shape err 0.025
+
+== coverage: 15 pseudo-experiments, sigma tilt+bump, 1e8 events ==
+  [F ] FD 1-5 GeV: mean -10.59 rms 10.61 in 1 sd 0.00 | FD/ND 1-5 GeV: mean -2.72 rms 2.72 in 1 sd 0.00 | PRISM residual chi2/K 5.97
+  [X ] FD 1-5 GeV: mean -0.51 rms 0.83 in 1 sd 0.73 | FD/ND 1-5 GeV: mean -0.64 rms 0.66 in 1 sd 1.00 | PRISM residual chi2/K 1.13
+  [XC] FD 1-5 GeV: mean -0.33 rms 0.86 in 1 sd 0.67 | FD/ND 1-5 GeV: mean -0.63 rms 0.64 in 1 sd 1.00 | PRISM residual chi2/K 1.13
+
+total time 264s

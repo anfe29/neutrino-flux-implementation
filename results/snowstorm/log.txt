@@ -1,0 +1,57 @@
+model sample: 227560 exit hadrons x 3 copies (11s)
+responses for ND: +-1 sigma 29s, SnowStorm 30s
+responses for FD: +-1 sigma 10s, SnowStorm 29s
+
+== Stage R: response accuracy vs brute-force re-tracking (independent decay draws) ==
+  [ND] single 2 sigma  pm_linear 1.79 | pm_separable 0.94 | ss_linear 2.03 | ss_quadratic 0.91 | pm_linear_smooth 1.17 | ss_quadratic_smooth 0.51   (chi2/obs)
+  [ND] joint 1 sigma   pm_linear 2.18 | pm_separable 2.12 | ss_linear 2.83 | ss_quadratic 0.94 | pm_linear_smooth 1.40 | ss_quadratic_smooth 0.55   (chi2/obs)
+  [ND] joint 2 sigma   pm_linear 4.67 | pm_separable 3.06 | ss_linear 7.70 | ss_quadratic 0.80 | pm_linear_smooth 2.39 | ss_quadratic_smooth 0.45   (chi2/obs)
+     worst pm_linear   : |pull|    7.3 at joint 2 sigma, t = [-2.5, -0.6, -5.8, 0.4, -1.2, 1.0, -0.0, -0.2, -1.7], pos 15 m
+     worst pm_separable: |pull|    3.7 at joint 2 sigma, t = [1.8, 1.7, -2.6, 0.2, 3.0, 0.3, -1.9, -3.8, 2.7], on-axis 3-5
+     worst ss_linear   : |pull|    9.7 at joint 2 sigma, t = [-2.5, -0.6, -5.8, 0.4, -1.2, 1.0, -0.0, -0.2, -1.7], pos 20 m
+     worst ss_quadratic: |pull|    3.1 at joint 1 sigma, t = [-0.4, -0.4, 0.3, -0.1, 1.0, 1.4, -0.1, -0.3, 1.3], on-axis 3-5
+     worst pm_linear_smooth: |pull|    5.9 at joint 2 sigma, t = [-2.5, -0.6, -5.8, 0.4, -1.2, 1.0, -0.0, -0.2, -1.7], on-axis 1-2
+     worst ss_quadratic_smooth: |pull|    2.5 at joint 2 sigma, t = [-2.5, -0.6, -5.8, 0.4, -1.2, 1.0, -0.0, -0.2, -1.7], on-axis 1-2
+  [FD] single 2 sigma  pm_linear 1.05 | pm_separable 0.59 | ss_linear 1.45 | ss_quadratic 1.05 | pm_linear_smooth 0.68 | ss_quadratic_smooth 0.71   (chi2/obs)
+  [FD] joint 1 sigma   pm_linear 1.46 | pm_separable 1.35 | ss_linear 2.08 | ss_quadratic 1.06 | pm_linear_smooth 1.10 | ss_quadratic_smooth 0.76   (chi2/obs)
+  [FD] joint 2 sigma   pm_linear 1.90 | pm_separable 2.07 | ss_linear 3.39 | ss_quadratic 1.05 | pm_linear_smooth 1.05 | ss_quadratic_smooth 0.52   (chi2/obs)
+     worst pm_linear   : |pull|    4.7 at joint 2 sigma, t = [-2.5, -0.6, -5.8, 0.4, -1.2, 1.0, -0.0, -0.2, -1.7], 1-2 GeV
+     worst pm_separable: |pull|    3.4 at joint 2 sigma, t = [1.8, 1.7, -2.6, 0.2, 3.0, 0.3, -1.9, -3.8, 2.7], 5-10 GeV
+     worst ss_linear   : |pull|    6.3 at joint 2 sigma, t = [-2.5, -0.6, -5.8, 0.4, -1.2, 1.0, -0.0, -0.2, -1.7], 1-2 GeV
+     worst ss_quadratic: |pull|    2.8 at joint 1 sigma, t = [0.0, 1.2, 2.5, -0.5, -1.0, -1.2, -1.5, -0.3, -1.6], 3-5 GeV
+     worst pm_linear_smooth: |pull|    3.9 at joint 2 sigma, t = [-2.5, -0.6, -5.8, 0.4, -1.2, 1.0, -0.0, -0.2, -1.7], 1-2 GeV
+     worst ss_quadratic_smooth: |pull|    2.4 at joint 1 sigma, t = [0.0, 1.2, 2.5, -0.5, -1.0, -1.2, -1.5, -0.3, -1.6], 0.3-1 GeV
+  (observables: flux per off-axis position and on-axis energy bands; pulls use the re-tracking noise plus each estimator's exact noise at that point, so chi2/obs ~ 1 means the estimator is right within its own noise)
+
+== Stage G: global fit with 9 beam parameters ==
+  true configuration (sigma): horn-1 current +0.11, horn-2 current -0.08, horn-1 x -0.80, horn-1 y -2.15, horn-2 x +1.21, horn-2 y -0.48, target z -0.19, beam x -0.88, beam y -0.58
+  closure (truth = model hadrons re-tracked at the true configuration, base hadron model), 1e8:
+    [pm_linear   ] ND chi2/bin 0.22 | beam chi2 23.4/9 (single start 23.4; objective 49.3 vs 49.3) | fitted +0.3 -0.0 -0.6 -0.1 +1.1 +0.2 -0.3 -0.5 +0.1 | pulls +0.3 +0.1 +0.9 +4.1 -0.3 +1.0 -0.2 +0.9 +1.1
+    [pm_separable] ND chi2/bin 0.16 | beam chi2 29.4/9 (single start 29.2; objective 35.7 vs 35.7) | fitted +0.3 +0.1 -0.4 -0.1 +0.8 +0.1 -0.3 -0.3 +0.1 | pulls +0.2 +0.4 +1.7 +3.7 -1.1 +0.8 -0.1 +1.3 +0.9
+    [ss_linear   ] ND chi2/bin 0.21 | beam chi2 18.2/9 (single start 18.2; objective 48.1 vs 48.1) | fitted +0.3 +0.3 -0.5 -0.5 +1.4 -0.2 +0.3 -0.3 -0.2 | pulls +0.5 +0.8 +1.0 +3.6 +0.6 +0.6 +1.0 +1.2 +0.7
+    [ss_quadratic] ND chi2/bin 0.15 | beam chi2 29.3/9 (single start 29.3; objective 34.3 vs 34.3) | fitted +0.4 +0.2 -0.5 -0.4 +1.2 -0.0 +0.2 -0.3 -0.6 | pulls +0.8 +0.7 +1.5 +4.6 +0.1 +1.0 +1.1 +1.6 +0.1
+    [pm_linear_smooth] ND chi2/bin 0.33 | beam chi2 6.4/9 (single start 6.4; objective 72.5 vs 72.5) | fitted +0.0 +0.1 -0.5 -0.5 +1.2 +0.2 -0.1 -0.5 -0.1 | pulls -0.1 +0.3 +0.8 +2.0 -0.0 +0.7 +0.2 +0.5 +0.5
+    [ss_quadratic_smooth] ND chi2/bin 0.29 | beam chi2 7.9/9 (single start 7.9; objective 64.4 vs 64.4) | fitted +0.3 +0.6 -0.4 -0.5 +1.4 +0.1 +0.3 -0.3 -0.6 | pulls +0.2 +1.1 +1.2 +2.0 +0.5 +0.7 +0.7 +1.0 -0.1
+  with nature (independent sample, nature hadron model):
+  [pm_linear    1e+06] it  3 ND chi2/bin  0.44 | FD 1-5 pull -0.21 | FD/ND pull -0.30 (sd 0.0031) | FD bins chi2  12.1/23 | PRISM chi2  32.3/27 | beam chi2 22.8/9
+  [pm_linear    1e+08] it  3 ND chi2/bin  0.78 | FD 1-5 pull -0.40 | FD/ND pull -0.33 (sd 0.0031) | FD bins chi2  12.2/23 | PRISM chi2  32.8/27 | beam chi2 41.2/9
+  [pm_separable 1e+06] it 10 ND chi2/bin  0.32 | FD 1-5 pull -0.10 | FD/ND pull +0.04 (sd 0.0049) | FD bins chi2   9.5/23 | PRISM chi2  18.1/27 | beam chi2 20.5/9
+  [pm_separable 1e+08] it  9 ND chi2/bin  0.50 | FD 1-5 pull -0.24 | FD/ND pull +0.01 (sd 0.0049) | FD bins chi2   9.8/23 | PRISM chi2  18.1/27 | beam chi2 22.1/9
+  [ss_linear    1e+06] it  3 ND chi2/bin  0.46 | FD 1-5 pull -0.24 | FD/ND pull -0.19 (sd 0.0025) | FD bins chi2  11.8/23 | PRISM chi2  27.2/27 | beam chi2 16.2/9
+  [ss_linear    1e+08] it  3 ND chi2/bin  0.80 | FD 1-5 pull -0.37 | FD/ND pull -0.21 (sd 0.0025) | FD bins chi2  12.3/23 | PRISM chi2  27.6/27 | beam chi2 29.1/9
+  [ss_quadratic 1e+06] it  5 ND chi2/bin  0.35 | FD 1-5 pull -0.25 | FD/ND pull -0.09 (sd 0.0032) | FD bins chi2  10.4/23 | PRISM chi2  17.5/27 | beam chi2 27.2/9
+  [ss_quadratic 1e+08] it  6 ND chi2/bin  0.58 | FD 1-5 pull -0.36 | FD/ND pull -0.13 (sd 0.0032) | FD bins chi2  10.9/23 | PRISM chi2  17.7/27 | beam chi2 48.2/9
+  [pm_linear_smooth 1e+06] it  3 ND chi2/bin  0.53 | FD 1-5 pull -0.26 | FD/ND pull -0.33 (sd 0.0025) | FD bins chi2  13.0/23 | PRISM chi2  32.8/27 | beam chi2 6.5/9
+  [pm_linear_smooth 1e+08] it  3 ND chi2/bin  0.94 | FD 1-5 pull -0.43 | FD/ND pull -0.36 (sd 0.0025) | FD bins chi2  13.1/23 | PRISM chi2  32.9/27 | beam chi2 10.3/9
+  [ss_quadratic_smooth 1e+06] it  9 ND chi2/bin  0.48 | FD 1-5 pull -0.32 | FD/ND pull -0.08 (sd 0.0026) | FD bins chi2  13.8/23 | PRISM chi2  29.3/27 | beam chi2 7.8/9
+  [ss_quadratic_smooth 1e+08] it 18 ND chi2/bin  0.83 | FD 1-5 pull -0.49 | FD/ND pull -0.15 (sd 0.0026) | FD bins chi2  14.1/23 | PRISM chi2  28.8/27 | beam chi2 16.7/9
+  beam-parameter posterior sd at 1e8 (ss_quadratic_smooth): horn-1 current sd 0.66, horn-2 current sd 0.52, horn-1 x sd 0.33, horn-1 y sd 0.78, horn-2 x sd 0.37, horn-2 y sd 0.76, target z sd 0.63, beam x sd 0.62, beam y sd 0.80
+
+== Stage G coverage: 15 pseudo-experiments at 1e8 ==
+  [pm_linear   ] FD 1-5 GeV: mean -0.35 rms 0.94 in 1 sd 0.67 | FD/ND 1-5 GeV: mean -0.33 rms 0.34 in 1 sd 1.00 | PRISM residual chi2/K 1.24
+  [ss_quadratic] FD 1-5 GeV: mean -0.31 rms 0.93 in 1 sd 0.67 | FD/ND 1-5 GeV: mean -0.13 rms 0.16 in 1 sd 1.00 | PRISM residual chi2/K 0.67
+  [pm_linear_smooth] FD 1-5 GeV: mean -0.38 rms 0.95 in 1 sd 0.67 | FD/ND 1-5 GeV: mean -0.36 rms 0.37 in 1 sd 1.00 | PRISM residual chi2/K 1.24
+  [ss_quadratic_smooth] FD 1-5 GeV: mean -0.45 rms 0.98 in 1 sd 0.67 | FD/ND 1-5 GeV: mean -0.15 rms 0.19 in 1 sd 1.00 | PRISM residual chi2/K 1.09
+
+cost: +-1 sigma: 18 configurations x 3 copies x 2 transports; SnowStorm: 1 ensemble x 16 copies x 2 transports
+total time 542s
